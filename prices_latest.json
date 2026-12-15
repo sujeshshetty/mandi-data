@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-15",
-  "updatedAtMs": 1797345025584,
-  "recordsCount": 110871,
+  "updatedAtMs": 1797346871639,
+  "recordsCount": 111000,
   "statesCount": 29,
   "commoditiesCount": 261,
   "records": [
@@ -343,7 +343,7 @@
       "commodity": "Jowar(Sorghum)",
       "variety": "Jowar (Yellow)",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6100,
+      "minPrice": 5750,
       "maxPrice": 6799,
       "modalPrice": 6400
     },
@@ -866,7 +866,18 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bhilwara",
+      "market": "Gangapur APMC",
+      "commodity": "Jowar(Sorghum)",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2500,
+      "maxPrice": 2700,
+      "modalPrice": 2600
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Jowar(Sorghum)",
       "variety": "Local",
@@ -1416,7 +1427,7 @@
     },
     {
       "state": "Chhattisgarh",
-      "district": "Sambalpur",
+      "district": "Kanker",
       "market": "Sambalpur APMC",
       "commodity": "Maize",
       "variety": "Hybrid",
@@ -1863,7 +1874,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2200,
       "maxPrice": 2745,
-      "modalPrice": 2415
+      "modalPrice": 2420
     },
     {
       "state": "Madhya Pradesh",
@@ -1955,6 +1966,28 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Banda",
+      "market": "Banda APMC",
+      "commodity": "Maize",
+      "variety": "Local",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2435,
+      "maxPrice": 2500,
+      "modalPrice": 2480
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Shivpuri",
+      "market": "Barad APMC",
+      "commodity": "Maize",
+      "variety": "Local",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2501,
+      "maxPrice": 2501,
+      "modalPrice": 2501
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Seoni",
       "market": "Barghat APMC",
       "commodity": "Maize",
@@ -1972,8 +2005,8 @@
       "variety": "Local",
       "arrivalDate": "2026-12-15",
       "minPrice": 2335,
-      "maxPrice": 2565,
-      "modalPrice": 2495
+      "maxPrice": 2630,
+      "modalPrice": 2510
     },
     {
       "state": "Madhya Pradesh",
@@ -2017,7 +2050,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2525,
       "maxPrice": 2760,
-      "modalPrice": 2758
+      "modalPrice": 2750
     },
     {
       "state": "Madhya Pradesh",
@@ -2026,9 +2059,9 @@
       "commodity": "Maize",
       "variety": "Deshi Red",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2610,
+      "minPrice": 2553,
       "maxPrice": 2768,
-      "modalPrice": 2718
+      "modalPrice": 2760
     },
     {
       "state": "Madhya Pradesh",
@@ -2083,7 +2116,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2300,
       "maxPrice": 2765,
-      "modalPrice": 2550
+      "modalPrice": 2620
     },
     {
       "state": "Madhya Pradesh",
@@ -2125,7 +2158,7 @@
       "commodity": "Maize",
       "variety": "Yellow",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2400,
+      "minPrice": 2000,
       "maxPrice": 2825,
       "modalPrice": 2825
     },
@@ -2137,8 +2170,8 @@
       "variety": "Yellow",
       "arrivalDate": "2026-12-15",
       "minPrice": 2600,
-      "maxPrice": 2700,
-      "modalPrice": 2700
+      "maxPrice": 2900,
+      "modalPrice": 2860
     },
     {
       "state": "Madhya Pradesh",
@@ -2147,7 +2180,7 @@
       "commodity": "Maize",
       "variety": "Local",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2640,
+      "minPrice": 2201,
       "maxPrice": 2910,
       "modalPrice": 2830
     },
@@ -2180,7 +2213,7 @@
       "commodity": "Maize",
       "variety": "Local",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2525,
+      "minPrice": 2010,
       "maxPrice": 2960,
       "modalPrice": 2670
     },
@@ -2191,9 +2224,9 @@
       "commodity": "Maize",
       "variety": "Local",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2500,
-      "maxPrice": 2655,
-      "modalPrice": 2600
+      "minPrice": 2455,
+      "maxPrice": 2665,
+      "modalPrice": 2655
     },
     {
       "state": "Madhya Pradesh",
@@ -2214,8 +2247,8 @@
       "variety": "Local",
       "arrivalDate": "2026-12-15",
       "minPrice": 2530,
-      "maxPrice": 2811,
-      "modalPrice": 2811
+      "maxPrice": 2861,
+      "modalPrice": 2861
     },
     {
       "state": "Madhya Pradesh",
@@ -2227,6 +2260,17 @@
       "minPrice": 2620,
       "maxPrice": 2756,
       "modalPrice": 2756
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Sagar",
+      "market": "Gadakota APMC",
+      "commodity": "Maize",
+      "variety": "Local",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2275,
+      "maxPrice": 2650,
+      "modalPrice": 2350
     },
     {
       "state": "Madhya Pradesh",
@@ -2257,7 +2301,7 @@
       "commodity": "Maize",
       "variety": "Local",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2340,
+      "minPrice": 2295,
       "maxPrice": 2650,
       "modalPrice": 2500
     },
@@ -2313,8 +2357,8 @@
       "variety": "Local",
       "arrivalDate": "2026-12-15",
       "minPrice": 2200,
-      "maxPrice": 2750,
-      "modalPrice": 2400
+      "maxPrice": 2800,
+      "modalPrice": 2565
     },
     {
       "state": "Madhya Pradesh",
@@ -2346,8 +2390,8 @@
       "variety": "Local",
       "arrivalDate": "2026-12-15",
       "minPrice": 2300,
-      "maxPrice": 2600,
-      "modalPrice": 2600
+      "maxPrice": 2610,
+      "modalPrice": 2610
     },
     {
       "state": "Madhya Pradesh",
@@ -2433,7 +2477,7 @@
       "commodity": "Maize",
       "variety": "Local",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2310,
+      "minPrice": 2270,
       "maxPrice": 2545,
       "modalPrice": 2470
     },
@@ -2444,8 +2488,8 @@
       "commodity": "Maize",
       "variety": "Yellow",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2350,
-      "maxPrice": 2610,
+      "minPrice": 2320,
+      "maxPrice": 2670,
       "modalPrice": 2510
     },
     {
@@ -2599,7 +2643,7 @@
       "variety": "Local",
       "arrivalDate": "2026-12-15",
       "minPrice": 2255,
-      "maxPrice": 2829,
+      "maxPrice": 2864,
       "modalPrice": 2725
     },
     {
@@ -2609,7 +2653,7 @@
       "commodity": "Maize",
       "variety": "Local",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2400,
+      "minPrice": 1800,
       "maxPrice": 2721,
       "modalPrice": 2600
     },
@@ -2721,7 +2765,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2400,
       "maxPrice": 2690,
-      "modalPrice": 2605
+      "modalPrice": 2580
     },
     {
       "state": "Madhya Pradesh",
@@ -2744,6 +2788,17 @@
       "minPrice": 2500,
       "maxPrice": 2541,
       "modalPrice": 2541
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Seoni",
+      "market": "Lakhnadon APMC",
+      "commodity": "Maize",
+      "variety": "Deshi Red",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2600,
+      "maxPrice": 2600,
+      "modalPrice": 2600
     },
     {
       "state": "Madhya Pradesh",
@@ -2774,9 +2829,9 @@
       "commodity": "Maize",
       "variety": "Local",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2446,
-      "maxPrice": 2702,
-      "modalPrice": 2614
+      "minPrice": 2400,
+      "maxPrice": 2713,
+      "modalPrice": 2610
     },
     {
       "state": "Madhya Pradesh",
@@ -2874,8 +2929,8 @@
       "variety": "Hybrid Red (Cattle Feed)",
       "arrivalDate": "2026-12-15",
       "minPrice": 2545,
-      "maxPrice": 2625,
-      "modalPrice": 2625
+      "maxPrice": 2680,
+      "modalPrice": 2680
     },
     {
       "state": "Madhya Pradesh",
@@ -2945,7 +3000,7 @@
     },
     {
       "state": "Madhya Pradesh",
-      "district": "Balodabazar",
+      "district": "Seoni",
       "market": "Palari APMC",
       "commodity": "Maize",
       "variety": "Local",
@@ -2956,7 +3011,7 @@
     },
     {
       "state": "Madhya Pradesh",
-      "district": "Balodabazar",
+      "district": "Seoni",
       "market": "Palari APMC",
       "commodity": "Maize",
       "variety": "Yellow",
@@ -3072,8 +3127,8 @@
       "variety": "Local",
       "arrivalDate": "2026-12-15",
       "minPrice": 2255,
-      "maxPrice": 2255,
-      "modalPrice": 2255
+      "maxPrice": 2480,
+      "modalPrice": 2480
     },
     {
       "state": "Madhya Pradesh",
@@ -3137,9 +3192,9 @@
       "commodity": "Maize",
       "variety": "Local",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2750,
-      "maxPrice": 2750,
-      "modalPrice": 2750
+      "minPrice": 2743,
+      "maxPrice": 2873,
+      "modalPrice": 2790
     },
     {
       "state": "Madhya Pradesh",
@@ -3170,7 +3225,7 @@
       "commodity": "Maize",
       "variety": "Local",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2250,
+      "minPrice": 2195,
       "maxPrice": 2620,
       "modalPrice": 2495
     },
@@ -3236,8 +3291,8 @@
       "commodity": "Maize",
       "variety": "Local",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2800,
-      "maxPrice": 2800,
+      "minPrice": 2735,
+      "maxPrice": 2815,
       "modalPrice": 2800
     },
     {
@@ -3258,7 +3313,7 @@
       "commodity": "Maize",
       "variety": "Yellow",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2590,
+      "minPrice": 2585,
       "maxPrice": 2750,
       "modalPrice": 2625
     },
@@ -3319,6 +3374,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Shivpuri",
+      "market": "Shivpuri APMC",
+      "commodity": "Maize",
+      "variety": "Local",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2620,
+      "maxPrice": 2620,
+      "modalPrice": 2620
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Raisen",
       "market": "Silvani APMC",
       "commodity": "Maize",
@@ -3359,7 +3425,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2500,
       "maxPrice": 2735,
-      "modalPrice": 2719
+      "modalPrice": 2600
     },
     {
       "state": "Madhya Pradesh",
@@ -3424,7 +3490,7 @@
       "variety": "Local",
       "arrivalDate": "2026-12-15",
       "minPrice": 2300,
-      "maxPrice": 2741,
+      "maxPrice": 2754,
       "modalPrice": 2641
     },
     {
@@ -3946,6 +4012,17 @@
     },
     {
       "state": "Rajasthan",
+      "district": "Bhilwara",
+      "market": "Gangapur APMC",
+      "commodity": "Maize",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2200,
+      "maxPrice": 2250,
+      "modalPrice": 2250
+    },
+    {
+      "state": "Rajasthan",
       "district": "Jhalawar",
       "market": "Iklera APMC",
       "commodity": "Maize",
@@ -3990,7 +4067,7 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Maize",
       "variety": "Local",
@@ -4683,7 +4760,7 @@
     },
     {
       "state": "Andhra Pradesh",
-      "district": "Dhamtari",
+      "district": "Chittor",
       "market": "Nagari APMC",
       "commodity": "Paddy(Common)",
       "variety": "Paddy",
@@ -5200,6 +5277,17 @@
     },
     {
       "state": "Chhattisgarh",
+      "district": "Sarangarh Bilaigarh",
+      "market": "Baramkela APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "1001",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2205,
+      "maxPrice": 2300,
+      "modalPrice": 2205
+    },
+    {
+      "state": "Chhattisgarh",
       "district": "Kanker",
       "market": "Bardewri APMC",
       "commodity": "Paddy(Common)",
@@ -5450,6 +5538,17 @@
       "minPrice": 2450,
       "maxPrice": 2452,
       "modalPrice": 2451
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Sarangarh Bilaigarh",
+      "market": "Sariya APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "1001",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2315,
+      "maxPrice": 2315,
+      "modalPrice": 2315
     },
     {
       "state": "Chhattisgarh",
@@ -5915,6 +6014,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Bhind",
+      "market": "Alampur APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Dhan",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2000,
+      "maxPrice": 4930,
+      "modalPrice": 4800
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Ashoknagar",
       "market": "Ashoknagar APMC",
       "commodity": "Paddy(Common)",
@@ -5923,17 +6033,6 @@
       "minPrice": 4725,
       "maxPrice": 4725,
       "modalPrice": 4725
-    },
-    {
-      "state": "Madhya Pradesh",
-      "district": "Narmadapuram",
-      "market": "Babai (Makhan Nagar) APMC",
-      "commodity": "Paddy(Common)",
-      "variety": "1885",
-      "arrivalDate": "2026-12-15",
-      "minPrice": 4851,
-      "maxPrice": 4851,
-      "modalPrice": 4851
     },
     {
       "state": "Madhya Pradesh",
@@ -5966,7 +6065,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 1795,
       "maxPrice": 1935,
-      "modalPrice": 1935
+      "modalPrice": 1900
     },
     {
       "state": "Madhya Pradesh",
@@ -5976,8 +6075,8 @@
       "variety": "Common",
       "arrivalDate": "2026-12-15",
       "minPrice": 1815,
-      "maxPrice": 1865,
-      "modalPrice": 1865
+      "maxPrice": 1900,
+      "modalPrice": 1900
     },
     {
       "state": "Madhya Pradesh",
@@ -5987,19 +6086,8 @@
       "variety": "Dhan",
       "arrivalDate": "2026-12-15",
       "minPrice": 1850,
-      "maxPrice": 1850,
-      "modalPrice": 1850
-    },
-    {
-      "state": "Madhya Pradesh",
-      "district": "Narmadapuram",
-      "market": "Bankhedi APMC",
-      "commodity": "Paddy(Common)",
-      "variety": "Dhan",
-      "arrivalDate": "2026-12-15",
-      "minPrice": 2051,
-      "maxPrice": 4916,
-      "modalPrice": 4850
+      "maxPrice": 1950,
+      "modalPrice": 1950
     },
     {
       "state": "Madhya Pradesh",
@@ -6041,9 +6129,9 @@
       "commodity": "Paddy(Common)",
       "variety": "Dhan",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2110,
-      "maxPrice": 2110,
-      "modalPrice": 2110
+      "minPrice": 2000,
+      "maxPrice": 4025,
+      "modalPrice": 4025
     },
     {
       "state": "Madhya Pradesh",
@@ -6086,7 +6174,7 @@
       "variety": "Dhan",
       "arrivalDate": "2026-12-15",
       "minPrice": 4205,
-      "maxPrice": 4875,
+      "maxPrice": 4900,
       "modalPrice": 4700
     },
     {
@@ -6146,6 +6234,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Rewa",
+      "market": "Chaakghat APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2500,
+      "maxPrice": 2500,
+      "modalPrice": 2500
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Gwalior",
       "market": "Dabra APMC",
       "commodity": "Paddy(Common)",
@@ -6165,17 +6264,6 @@
       "minPrice": 3870,
       "maxPrice": 5100,
       "modalPrice": 3900
-    },
-    {
-      "state": "Madhya Pradesh",
-      "district": "Gwalior",
-      "market": "Dabra APMC",
-      "commodity": "Paddy(Common)",
-      "variety": "1718",
-      "arrivalDate": "2026-12-15",
-      "minPrice": 4450,
-      "maxPrice": 5100,
-      "modalPrice": 4700
     },
     {
       "state": "Madhya Pradesh",
@@ -6206,7 +6294,7 @@
       "commodity": "Paddy(Common)",
       "variety": "Other",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2100,
+      "minPrice": 2000,
       "maxPrice": 2315,
       "modalPrice": 2300
     },
@@ -6217,7 +6305,7 @@
       "commodity": "Paddy(Common)",
       "variety": "Kranti",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2350,
+      "minPrice": 2225,
       "maxPrice": 2740,
       "modalPrice": 2400
     },
@@ -6228,7 +6316,7 @@
       "commodity": "Paddy(Common)",
       "variety": "1718",
       "arrivalDate": "2026-12-15",
-      "minPrice": 4803,
+      "minPrice": 3911,
       "maxPrice": 4803,
       "modalPrice": 4803
     },
@@ -6349,7 +6437,7 @@
       "commodity": "Paddy(Common)",
       "variety": "Basmati 1509",
       "arrivalDate": "2026-12-15",
-      "minPrice": 4350,
+      "minPrice": 4195,
       "maxPrice": 5070,
       "modalPrice": 4750
     },
@@ -6393,9 +6481,20 @@
       "commodity": "Paddy(Common)",
       "variety": "1718",
       "arrivalDate": "2026-12-15",
-      "minPrice": 4595,
+      "minPrice": 3755,
       "maxPrice": 4960,
       "modalPrice": 4760
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Bhind",
+      "market": "Gohad APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "1121",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4600,
+      "maxPrice": 4600,
+      "modalPrice": 4600
     },
     {
       "state": "Madhya Pradesh",
@@ -6460,7 +6559,7 @@
       "variety": "Dhan",
       "arrivalDate": "2026-12-15",
       "minPrice": 1600,
-      "maxPrice": 4510,
+      "maxPrice": 4550,
       "modalPrice": 2100
     },
     {
@@ -6553,6 +6652,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Mandla",
+      "market": "Krishi Upaj Mandi Samiti Bichhiya",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2250,
+      "maxPrice": 2250,
+      "modalPrice": 2250
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Seoni",
       "market": "Lakhnadon APMC",
       "commodity": "Paddy(Common)",
@@ -6586,12 +6696,23 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Shivpuri",
+      "market": "Magroni APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4325,
+      "maxPrice": 5050,
+      "modalPrice": 4815
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Maihar",
       "market": "Maihar APMC",
       "commodity": "Paddy(Common)",
       "variety": "Paddy",
       "arrivalDate": "2026-12-15",
-      "minPrice": 1950,
+      "minPrice": 1400,
       "maxPrice": 2099,
       "modalPrice": 2099
     },
@@ -6729,6 +6850,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Raisen",
+      "market": "Obedullaganj APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Kranti",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2500,
+      "maxPrice": 2500,
+      "modalPrice": 2500
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Jabalpur",
       "market": "Paatan APMC",
       "commodity": "Paddy(Common)",
@@ -6759,6 +6891,17 @@
       "minPrice": 1700,
       "maxPrice": 2600,
       "modalPrice": 2600
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Ashoknagar",
+      "market": "Piprai APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Dhan",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4000,
+      "maxPrice": 4000,
+      "modalPrice": 4000
     },
     {
       "state": "Madhya Pradesh",
@@ -6800,7 +6943,7 @@
       "commodity": "Paddy(Common)",
       "variety": "Common",
       "arrivalDate": "2026-12-15",
-      "minPrice": 1670,
+      "minPrice": 1602,
       "maxPrice": 2515,
       "modalPrice": 2140
     },
@@ -6858,6 +7001,17 @@
       "minPrice": 4880,
       "maxPrice": 4880,
       "modalPrice": 4880
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Sheopur",
+      "market": "Sheopurkalan APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Red",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4850,
+      "maxPrice": 4850,
+      "modalPrice": 4850
     },
     {
       "state": "Madhya Pradesh",
@@ -6965,9 +7119,9 @@
       "commodity": "Paddy(Common)",
       "variety": "Other",
       "arrivalDate": "2026-12-15",
-      "minPrice": 3750,
-      "maxPrice": 4300,
-      "modalPrice": 4111
+      "minPrice": 3468,
+      "maxPrice": 4165,
+      "modalPrice": 3875
     },
     {
       "state": "Maharashtra",
@@ -7081,7 +7235,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Paddy(Common)",
       "variety": "Basmati",
@@ -7224,6 +7378,17 @@
     },
     {
       "state": "Tamil Nadu",
+      "district": "Thiruvannamalai",
+      "market": "Polur RM",
+      "commodity": "Paddy(Common)",
+      "variety": "ADT 37",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2012,
+      "maxPrice": 2919,
+      "modalPrice": 2466
+    },
+    {
+      "state": "Tamil Nadu",
       "district": "Thoothukudi",
       "market": "Sathankulam RM",
       "commodity": "Paddy(Common)",
@@ -7254,6 +7419,17 @@
       "minPrice": 2419,
       "maxPrice": 2419,
       "modalPrice": 2419
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Thiruvannamalai",
+      "market": "Vandavasi RM",
+      "commodity": "Paddy(Common)",
+      "variety": "ADT 37",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2585,
+      "maxPrice": 3044,
+      "modalPrice": 2814
     },
     {
       "state": "Tamil Nadu",
@@ -7309,6 +7485,17 @@
       "minPrice": 2409,
       "maxPrice": 2600,
       "modalPrice": 2509
+    },
+    {
+      "state": "Telangana",
+      "district": "Mahbubnagar",
+      "market": "Devarakadra APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 3109,
+      "maxPrice": 3616,
+      "modalPrice": 3363
     },
     {
       "state": "Telangana",
@@ -7554,7 +7741,7 @@
     },
     {
       "state": "Uttar Pradesh",
-      "district": "Sagar",
+      "district": "Banda",
       "market": "Banda APMC",
       "commodity": "Paddy(Common)",
       "variety": "Other",
@@ -7884,7 +8071,7 @@
     },
     {
       "state": "Uttar Pradesh",
-      "district": "Amethi",
+      "district": "Kapurthala",
       "market": "Sultanpur APMC",
       "commodity": "Paddy(Common)",
       "variety": "Common",
@@ -9578,7 +9765,7 @@
     },
     {
       "state": "Madhya Pradesh",
-      "district": "Jogulamba Gadwal",
+      "district": "Bhind",
       "market": "Alampur APMC",
       "commodity": "Wheat",
       "variety": "Wheat",
@@ -9589,7 +9776,7 @@
     },
     {
       "state": "Madhya Pradesh",
-      "district": "Jogulamba Gadwal",
+      "district": "Bhind",
       "market": "Alampur APMC",
       "commodity": "Wheat",
       "variety": "Mill Quality",
@@ -9606,7 +9793,7 @@
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
       "minPrice": 2600,
-      "maxPrice": 2680,
+      "maxPrice": 2700,
       "modalPrice": 2650
     },
     {
@@ -9638,9 +9825,9 @@
       "commodity": "Wheat",
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2701,
+      "minPrice": 2650,
       "maxPrice": 2860,
-      "modalPrice": 2860
+      "modalPrice": 2700
     },
     {
       "state": "Madhya Pradesh",
@@ -9693,7 +9880,7 @@
       "commodity": "Wheat",
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2732,
+      "minPrice": 2710,
       "maxPrice": 2895,
       "modalPrice": 2895
     },
@@ -9759,7 +9946,7 @@
       "commodity": "Wheat",
       "variety": "Local",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2700,
+      "minPrice": 2550,
       "maxPrice": 2817,
       "modalPrice": 2798
     },
@@ -9776,7 +9963,7 @@
     },
     {
       "state": "Madhya Pradesh",
-      "district": "Sagar",
+      "district": "Banda",
       "market": "Banda APMC",
       "commodity": "Wheat",
       "variety": "Wheat",
@@ -9815,8 +10002,8 @@
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
       "minPrice": 2625,
-      "maxPrice": 2660,
-      "modalPrice": 2660
+      "maxPrice": 2671,
+      "modalPrice": 2671
     },
     {
       "state": "Madhya Pradesh",
@@ -9897,12 +10084,23 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Bhind",
+      "market": "Bhind APMC",
+      "commodity": "Wheat",
+      "variety": "Wheat",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2639,
+      "maxPrice": 2730,
+      "modalPrice": 2730
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Bhopal",
       "market": "Bhopal APMC",
       "commodity": "Wheat",
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2670,
+      "minPrice": 2663,
       "maxPrice": 4300,
       "modalPrice": 4300
     },
@@ -9924,9 +10122,9 @@
       "commodity": "Wheat",
       "variety": "Mill Quality",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2666,
-      "maxPrice": 2666,
-      "modalPrice": 2666
+      "minPrice": 2625,
+      "maxPrice": 2670,
+      "modalPrice": 2670
     },
     {
       "state": "Madhya Pradesh",
@@ -10018,6 +10216,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Datia",
+      "market": "Datia APMC",
+      "commodity": "Wheat",
+      "variety": "Wheat",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2640,
+      "maxPrice": 2640,
+      "modalPrice": 2640
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Panna",
       "market": "Devandranagar APMC",
       "commodity": "Wheat",
@@ -10045,7 +10254,7 @@
       "commodity": "Wheat",
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2815,
+      "minPrice": 2811,
       "maxPrice": 2994,
       "modalPrice": 2962
     },
@@ -10056,7 +10265,7 @@
       "commodity": "Wheat",
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2388,
+      "minPrice": 2370,
       "maxPrice": 3312,
       "modalPrice": 3140
     },
@@ -10179,7 +10388,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2550,
       "maxPrice": 3325,
-      "modalPrice": 2860
+      "modalPrice": 2600
     },
     {
       "state": "Madhya Pradesh",
@@ -10222,8 +10431,8 @@
       "variety": "Sharbati",
       "arrivalDate": "2026-12-15",
       "minPrice": 3580,
-      "maxPrice": 3580,
-      "modalPrice": 3580
+      "maxPrice": 4280,
+      "modalPrice": 4280
     },
     {
       "state": "Madhya Pradesh",
@@ -10311,7 +10520,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2500,
       "maxPrice": 5510,
-      "modalPrice": 2760
+      "modalPrice": 2765
     },
     {
       "state": "Madhya Pradesh",
@@ -10464,8 +10673,8 @@
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
       "minPrice": 2475,
-      "maxPrice": 2485,
-      "modalPrice": 2480
+      "maxPrice": 2495,
+      "modalPrice": 2495
     },
     {
       "state": "Madhya Pradesh",
@@ -10641,7 +10850,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2675,
       "maxPrice": 3025,
-      "modalPrice": 2875
+      "modalPrice": 2900
     },
     {
       "state": "Madhya Pradesh",
@@ -10860,8 +11069,8 @@
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
       "minPrice": 2605,
-      "maxPrice": 2610,
-      "modalPrice": 2610
+      "maxPrice": 2655,
+      "modalPrice": 2655
     },
     {
       "state": "Madhya Pradesh",
@@ -10914,7 +11123,7 @@
       "commodity": "Wheat",
       "variety": "Local",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2571,
+      "minPrice": 2550,
       "maxPrice": 2571,
       "modalPrice": 2571
     },
@@ -10926,8 +11135,8 @@
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
       "minPrice": 2580,
-      "maxPrice": 2824,
-      "modalPrice": 2824
+      "maxPrice": 2954,
+      "modalPrice": 2811
     },
     {
       "state": "Madhya Pradesh",
@@ -11014,7 +11223,7 @@
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
       "minPrice": 2580,
-      "maxPrice": 2600,
+      "maxPrice": 2610,
       "modalPrice": 2600
     },
     {
@@ -11027,6 +11236,17 @@
       "minPrice": 2750,
       "maxPrice": 2811,
       "modalPrice": 2811
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Ashoknagar",
+      "market": "Mungawali APMC",
+      "commodity": "Wheat",
+      "variety": "Wheat",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2600,
+      "maxPrice": 2600,
+      "modalPrice": 2600
     },
     {
       "state": "Madhya Pradesh",
@@ -11074,6 +11294,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Narmadapuram",
+      "market": "Narmadapuram APMC",
+      "commodity": "Wheat",
+      "variety": "Wheat",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2510,
+      "maxPrice": 2525,
+      "modalPrice": 2525
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Rajgarh",
       "market": "Narsinghgarh APMC",
       "commodity": "Wheat",
@@ -11102,7 +11333,7 @@
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
       "minPrice": 2626,
-      "maxPrice": 2650,
+      "maxPrice": 2656,
       "modalPrice": 2630
     },
     {
@@ -11195,7 +11426,7 @@
     },
     {
       "state": "Madhya Pradesh",
-      "district": "Balodabazar",
+      "district": "Seoni",
       "market": "Palari APMC",
       "commodity": "Wheat",
       "variety": "Local",
@@ -11421,8 +11652,8 @@
       "variety": "Mill Quality",
       "arrivalDate": "2026-12-15",
       "minPrice": 2575,
-      "maxPrice": 2575,
-      "modalPrice": 2575
+      "maxPrice": 2713,
+      "modalPrice": 2713
     },
     {
       "state": "Madhya Pradesh",
@@ -11437,13 +11668,24 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Morena",
+      "market": "Sabalgarh APMC",
+      "commodity": "Wheat",
+      "variety": "Mill Quality",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2700,
+      "maxPrice": 2775,
+      "modalPrice": 2700
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Shivamogga",
       "market": "Sagar APMC",
       "commodity": "Wheat",
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
       "minPrice": 1705,
-      "maxPrice": 3000,
+      "maxPrice": 3350,
       "modalPrice": 2665
     },
     {
@@ -11532,7 +11774,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2520,
       "maxPrice": 2727,
-      "modalPrice": 2669
+      "modalPrice": 2640
     },
     {
       "state": "Madhya Pradesh",
@@ -11576,7 +11818,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2965,
       "maxPrice": 3189,
-      "modalPrice": 3160
+      "modalPrice": 3100
     },
     {
       "state": "Madhya Pradesh",
@@ -11586,8 +11828,8 @@
       "variety": "Mill Quality",
       "arrivalDate": "2026-12-15",
       "minPrice": 2525,
-      "maxPrice": 2525,
-      "modalPrice": 2525
+      "maxPrice": 2550,
+      "modalPrice": 2550
     },
     {
       "state": "Madhya Pradesh",
@@ -11695,7 +11937,7 @@
       "commodity": "Wheat",
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2680,
+      "minPrice": 2590,
       "maxPrice": 2745,
       "modalPrice": 2745
     },
@@ -11709,6 +11951,17 @@
       "minPrice": 2655,
       "maxPrice": 2880,
       "modalPrice": 2703
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Shivpuri",
+      "market": "Shivpuri APMC",
+      "commodity": "Wheat",
+      "variety": "Wheat",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2700,
+      "maxPrice": 2710,
+      "modalPrice": 2710
     },
     {
       "state": "Madhya Pradesh",
@@ -11838,7 +12091,7 @@
       "commodity": "Wheat",
       "variety": "Wheat",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2695,
+      "minPrice": 2648,
       "maxPrice": 2750,
       "modalPrice": 2750
     },
@@ -12735,7 +12988,7 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Wheat",
       "variety": "Local",
@@ -12798,6 +13051,17 @@
       "minPrice": 2500,
       "maxPrice": 2705,
       "modalPrice": 2602
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Chittorgarh",
+      "market": "Nimbahera APMC",
+      "commodity": "Wheat",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2851,
+      "maxPrice": 3241,
+      "modalPrice": 3000
     },
     {
       "state": "Rajasthan",
@@ -12999,7 +13263,7 @@
     },
     {
       "state": "Uttar Pradesh",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Wheat",
       "variety": "Dara",
@@ -14071,9 +14335,20 @@
       "commodity": "Groundnut",
       "variety": "Big (With Shell)",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6800,
+      "minPrice": 6750,
       "maxPrice": 7100,
-      "modalPrice": 7100
+      "modalPrice": 7070
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Chhatarpur",
+      "market": "Bijawar APMC",
+      "commodity": "Groundnut",
+      "variety": "Big (With Shell)",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6756,
+      "maxPrice": 6756,
+      "modalPrice": 6756
     },
     {
       "state": "Madhya Pradesh",
@@ -14194,7 +14469,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2000,
       "maxPrice": 10200,
-      "modalPrice": 6500
+      "modalPrice": 6700
     },
     {
       "state": "Madhya Pradesh",
@@ -14236,9 +14511,9 @@
       "commodity": "Groundnut",
       "variety": "Big (With Shell)",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6205,
-      "maxPrice": 6800,
-      "modalPrice": 6800
+      "minPrice": 5920,
+      "maxPrice": 6910,
+      "modalPrice": 6910
     },
     {
       "state": "Madhya Pradesh",
@@ -14294,6 +14569,17 @@
       "minPrice": 5105,
       "maxPrice": 5105,
       "modalPrice": 5105
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Mandsaur",
+      "market": "Sitamau APMC",
+      "commodity": "Groundnut",
+      "variety": "Big (With Shell)",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6010,
+      "maxPrice": 9199,
+      "modalPrice": 6400
     },
     {
       "state": "Madhya Pradesh",
@@ -14360,6 +14646,17 @@
       "minPrice": 7100,
       "maxPrice": 8300,
       "modalPrice": 7700
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Chittorgarh",
+      "market": "Nimbahera APMC",
+      "commodity": "Groundnut",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6600,
+      "maxPrice": 7300,
+      "modalPrice": 6900
     },
     {
       "state": "Rajasthan",
@@ -15004,7 +15301,7 @@
       "district": "Warangal",
       "market": "Warangal APMC",
       "commodity": "Groundnut",
-      "variety": "F.A.Q",
+      "variety": "Local",
       "arrivalDate": "2026-12-15",
       "minPrice": 6000,
       "maxPrice": 8790,
@@ -15705,7 +16002,7 @@
     },
     {
       "state": "Madhya Pradesh",
-      "district": "Sagar",
+      "district": "Banda",
       "market": "Banda APMC",
       "commodity": "Bengal Gram(Gram)(Whole)",
       "variety": "Gram",
@@ -15721,7 +16018,7 @@
       "commodity": "Bengal Gram(Gram)(Whole)",
       "variety": "Gram",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6800,
+      "minPrice": 6000,
       "maxPrice": 6800,
       "modalPrice": 6800
     },
@@ -15743,7 +16040,7 @@
       "commodity": "Bengal Gram(Gram)(Whole)",
       "variety": "Gram",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6350,
+      "minPrice": 6260,
       "maxPrice": 6980,
       "modalPrice": 6980
     },
@@ -15782,6 +16079,39 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Chhatarpur",
+      "market": "Bijawar APMC",
+      "commodity": "Bengal Gram(Gram)(Whole)",
+      "variety": "Desi (F.A.Q. Split)",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6700,
+      "maxPrice": 6826,
+      "modalPrice": 6826
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Guna",
+      "market": "Binaganj APMC",
+      "commodity": "Bengal Gram(Gram)(Whole)",
+      "variety": "Gram",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6000,
+      "maxPrice": 7170,
+      "modalPrice": 7170
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Chhatarpur",
+      "market": "Chhatarpur APMC",
+      "commodity": "Bengal Gram(Gram)(Whole)",
+      "variety": "Gram",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6625,
+      "maxPrice": 6650,
+      "modalPrice": 6650
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Mandsaur",
       "market": "Daloda APMC",
       "commodity": "Bengal Gram(Gram)(Whole)",
@@ -15800,7 +16130,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 4790,
       "maxPrice": 7255,
-      "modalPrice": 7255
+      "modalPrice": 7100
     },
     {
       "state": "Madhya Pradesh",
@@ -15910,7 +16240,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 1901,
       "maxPrice": 7290,
-      "modalPrice": 6400
+      "modalPrice": 7200
     },
     {
       "state": "Madhya Pradesh",
@@ -15964,8 +16294,8 @@
       "variety": "Gram",
       "arrivalDate": "2026-12-15",
       "minPrice": 5805,
-      "maxPrice": 6826,
-      "modalPrice": 6826
+      "maxPrice": 6926,
+      "modalPrice": 6926
     },
     {
       "state": "Madhya Pradesh",
@@ -15974,9 +16304,9 @@
       "commodity": "Bengal Gram(Gram)(Whole)",
       "variety": "Gram",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6650,
+      "minPrice": 6000,
       "maxPrice": 7100,
-      "modalPrice": 7100
+      "modalPrice": 6300
     },
     {
       "state": "Madhya Pradesh",
@@ -16185,7 +16515,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 5000,
       "maxPrice": 7000,
-      "modalPrice": 6900
+      "modalPrice": 7000
     },
     {
       "state": "Madhya Pradesh",
@@ -16194,7 +16524,7 @@
       "commodity": "Bengal Gram(Gram)(Whole)",
       "variety": "Chana Kabuli",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6500,
+      "minPrice": 5040,
       "maxPrice": 8500,
       "modalPrice": 8500
     },
@@ -16304,7 +16634,7 @@
       "commodity": "Bengal Gram(Gram)(Whole)",
       "variety": "Gram",
       "arrivalDate": "2026-12-15",
-      "minPrice": 7135,
+      "minPrice": 6220,
       "maxPrice": 7135,
       "modalPrice": 7135
     },
@@ -16326,7 +16656,7 @@
       "commodity": "Bengal Gram(Gram)(Whole)",
       "variety": "Gram",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6085,
+      "minPrice": 6000,
       "maxPrice": 6990,
       "modalPrice": 6900
     },
@@ -16414,9 +16744,9 @@
       "commodity": "Bengal Gram(Gram)(Whole)",
       "variety": "Gram",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6345,
-      "maxPrice": 6535,
-      "modalPrice": 6535
+      "minPrice": 3650,
+      "maxPrice": 6955,
+      "modalPrice": 6955
     },
     {
       "state": "Madhya Pradesh",
@@ -16602,8 +16932,8 @@
       "variety": "Gram",
       "arrivalDate": "2026-12-15",
       "minPrice": 5865,
-      "maxPrice": 6975,
-      "modalPrice": 6900
+      "maxPrice": 7100,
+      "modalPrice": 7100
     },
     {
       "state": "Madhya Pradesh",
@@ -16645,7 +16975,7 @@
       "commodity": "Bengal Gram(Gram)(Whole)",
       "variety": "Desi (F.A.Q. Split)",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6150,
+      "minPrice": 5100,
       "maxPrice": 7200,
       "modalPrice": 6805
     },
@@ -17399,7 +17729,7 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Bengal Gram(Gram)(Whole)",
       "variety": "Other",
@@ -18147,6 +18477,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Chhatarpur",
+      "market": "Chhatarpur APMC",
+      "commodity": "Black Gram(Urd Beans)(Whole)",
+      "variety": "Urda/Urd",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 5500,
+      "maxPrice": 6500,
+      "modalPrice": 6500
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Mandsaur",
       "market": "Daloda APMC",
       "commodity": "Black Gram(Urd Beans)(Whole)",
@@ -18582,8 +18923,8 @@
       "variety": "Urda/Urd",
       "arrivalDate": "2026-12-15",
       "minPrice": 5705,
-      "maxPrice": 5705,
-      "modalPrice": 5705
+      "maxPrice": 8255,
+      "modalPrice": 8255
     },
     {
       "state": "Madhya Pradesh",
@@ -18593,8 +18934,8 @@
       "variety": "Urda/Urd",
       "arrivalDate": "2026-12-15",
       "minPrice": 3601,
-      "maxPrice": 7291,
-      "modalPrice": 7291
+      "maxPrice": 7386,
+      "modalPrice": 7386
     },
     {
       "state": "Madhya Pradesh",
@@ -18603,7 +18944,7 @@
       "commodity": "Black Gram(Urd Beans)(Whole)",
       "variety": "Urda/Urd",
       "arrivalDate": "2026-12-15",
-      "minPrice": 7005,
+      "minPrice": 5000,
       "maxPrice": 7510,
       "modalPrice": 7510
     },
@@ -18884,7 +19225,7 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Black Gram(Urd Beans)(Whole)",
       "variety": "Other",
@@ -19368,6 +19709,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Ratlam",
+      "market": "Jaora APMC",
+      "commodity": "Green Gram(Moong)(Whole)",
+      "variety": "Green (Whole)",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 7581,
+      "maxPrice": 7581,
+      "modalPrice": 7581
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Damoh",
       "market": "Javera APMC",
       "commodity": "Green Gram(Moong)(Whole)",
@@ -19420,6 +19772,17 @@
       "minPrice": 6400,
       "maxPrice": 7730,
       "modalPrice": 7730
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Narsinghpur",
+      "market": "Narsinghpur APMC",
+      "commodity": "Green Gram(Moong)(Whole)",
+      "variety": "Green (Whole)",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 7399,
+      "maxPrice": 7399,
+      "modalPrice": 7399
     },
     {
       "state": "Madhya Pradesh",
@@ -19687,7 +20050,18 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Ganganagar",
+      "market": "Gharsana APMC",
+      "commodity": "Green Gram(Moong)(Whole)",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6900,
+      "maxPrice": 8375,
+      "modalPrice": 8150
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Green Gram(Moong)(Whole)",
       "variety": "Other",
@@ -21014,7 +21388,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 8050,
       "maxPrice": 9650,
-      "modalPrice": 9100
+      "modalPrice": 9000
     },
     {
       "state": "Madhya Pradesh",
@@ -21100,7 +21474,7 @@
       "commodity": "Cotton",
       "variety": "Without Ginned Cotton",
       "arrivalDate": "2026-12-15",
-      "minPrice": 10825,
+      "minPrice": 8825,
       "maxPrice": 10825,
       "modalPrice": 10825
     },
@@ -21177,9 +21551,9 @@
       "commodity": "Cotton",
       "variety": "Without Ginned Cotton",
       "arrivalDate": "2026-12-15",
-      "minPrice": 17,
+      "minPrice": 9200,
       "maxPrice": 11598,
-      "modalPrice": 10452
+      "modalPrice": 10600
     },
     {
       "state": "Madhya Pradesh",
@@ -21235,6 +21609,17 @@
       "minPrice": 9200,
       "maxPrice": 9400,
       "modalPrice": 9300
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Nagpur",
+      "market": "APMC Bhiwapur",
+      "commodity": "Cotton",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 8900,
+      "maxPrice": 9310,
+      "modalPrice": 9130
     },
     {
       "state": "Maharashtra",
@@ -21345,6 +21730,17 @@
       "minPrice": 9120,
       "maxPrice": 9230,
       "modalPrice": 9150
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Nagpur",
+      "market": "APMC Mandhal",
+      "commodity": "Cotton",
+      "variety": "Desi",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 9200,
+      "maxPrice": 9325,
+      "modalPrice": 9250
     },
     {
       "state": "Maharashtra",
@@ -21565,6 +21961,17 @@
       "minPrice": 9076,
       "maxPrice": 9380,
       "modalPrice": 9283
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Bhilwara",
+      "market": "Gangapur APMC",
+      "commodity": "Cotton",
+      "variety": "Bunny",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 8300,
+      "maxPrice": 8400,
+      "modalPrice": 8350
     },
     {
       "state": "Rajasthan",
@@ -22393,7 +22800,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Apple",
       "variety": "Apple",
@@ -22943,7 +23350,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Apple",
       "variety": "Other",
@@ -23006,6 +23413,17 @@
       "minPrice": 12000,
       "maxPrice": 14000,
       "modalPrice": 13000
+    },
+    {
+      "state": "Punjab",
+      "district": "Hoshiarpur",
+      "market": "Mukerian(Talwara) APMC",
+      "commodity": "Apple",
+      "variety": "Apple",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 5000,
+      "maxPrice": 15000,
+      "modalPrice": 10000
     },
     {
       "state": "Punjab",
@@ -23405,7 +23823,7 @@
     },
     {
       "state": "Uttar Pradesh",
-      "district": "Bilaspur",
+      "district": "Yamuna Nagar",
       "market": "Bilaspur APMC",
       "commodity": "Apple",
       "variety": "Other",
@@ -23482,7 +23900,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Apple",
       "variety": "Apple",
@@ -23999,7 +24417,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Banana",
       "variety": "Medium",
@@ -25638,7 +26056,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Banana",
       "variety": "Other",
@@ -25690,6 +26108,17 @@
       "minPrice": 2500,
       "maxPrice": 3500,
       "modalPrice": 3000
+    },
+    {
+      "state": "Punjab",
+      "district": "Hoshiarpur",
+      "market": "Mukerian(Talwara) APMC",
+      "commodity": "Banana",
+      "variety": "Banana - Ripe",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2000,
+      "maxPrice": 3000,
+      "modalPrice": 2500
     },
     {
       "state": "Punjab",
@@ -27629,7 +28058,7 @@
     },
     {
       "state": "Uttar Pradesh",
-      "district": "Bilaspur",
+      "district": "Yamuna Nagar",
       "market": "Bilaspur APMC",
       "commodity": "Banana",
       "variety": "Other",
@@ -27871,7 +28300,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Orange",
       "variety": "Orange",
@@ -28256,7 +28685,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Orange",
       "variety": "Orange",
@@ -28663,7 +29092,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Orange",
       "variety": "Orange",
@@ -28894,7 +29323,7 @@
     },
     {
       "state": "Madhya Pradesh",
-      "district": "Jogulamba Gadwal",
+      "district": "Bhind",
       "market": "Alampur APMC",
       "commodity": "Mustard",
       "variety": "Sarson(Black)",
@@ -29009,8 +29438,8 @@
       "commodity": "Mustard",
       "variety": "Mustard",
       "arrivalDate": "2026-12-15",
-      "minPrice": 7280,
-      "maxPrice": 7400,
+      "minPrice": 4010,
+      "maxPrice": 7980,
       "modalPrice": 7400
     },
     {
@@ -29251,9 +29680,9 @@
       "commodity": "Mustard",
       "variety": "Mustard",
       "arrivalDate": "2026-12-15",
-      "minPrice": 8150,
+      "minPrice": 5900,
       "maxPrice": 8440,
-      "modalPrice": 8300
+      "modalPrice": 8353
     },
     {
       "state": "Madhya Pradesh",
@@ -29285,7 +29714,7 @@
       "variety": "Mustard",
       "arrivalDate": "2026-12-15",
       "minPrice": 7000,
-      "maxPrice": 7000,
+      "maxPrice": 8075,
       "modalPrice": 7000
     },
     {
@@ -29318,8 +29747,8 @@
       "variety": "Mustard",
       "arrivalDate": "2026-12-15",
       "minPrice": 7900,
-      "maxPrice": 8721,
-      "modalPrice": 7900
+      "maxPrice": 8730,
+      "modalPrice": 8730
     },
     {
       "state": "Madhya Pradesh",
@@ -29345,6 +29774,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Damoh",
+      "market": "Patharia APMC",
+      "commodity": "Mustard",
+      "variety": "Mustard",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6970,
+      "maxPrice": 6970,
+      "modalPrice": 6970
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Mandsaur",
       "market": "Piplya APMC",
       "commodity": "Mustard",
@@ -29367,6 +29807,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Morena",
+      "market": "Sabalgarh APMC",
+      "commodity": "Mustard",
+      "variety": "Mustard",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 8870,
+      "maxPrice": 8870,
+      "modalPrice": 8870
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Shivamogga",
       "market": "Sagar APMC",
       "commodity": "Mustard",
@@ -29383,7 +29834,7 @@
       "commodity": "Mustard",
       "variety": "Mustard",
       "arrivalDate": "2026-12-15",
-      "minPrice": 7805,
+      "minPrice": 6868,
       "maxPrice": 8850,
       "modalPrice": 8305
     },
@@ -29422,6 +29873,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Shivpuri",
+      "market": "Shivpuri APMC",
+      "commodity": "Mustard",
+      "variety": "Mustard",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 8700,
+      "maxPrice": 8700,
+      "modalPrice": 8700
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Shajapur",
       "market": "Shujalpur APMC",
       "commodity": "Mustard",
@@ -29430,6 +29892,17 @@
       "minPrice": 7790,
       "maxPrice": 7790,
       "modalPrice": 7790
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Vidisha",
+      "market": "Sironj APMC",
+      "commodity": "Mustard",
+      "variety": "Mustard",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 7800,
+      "maxPrice": 7800,
+      "modalPrice": 7800
     },
     {
       "state": "Madhya Pradesh",
@@ -29576,6 +30049,17 @@
     },
     {
       "state": "Rajasthan",
+      "district": "Ganganagar",
+      "market": "Gharsana APMC",
+      "commodity": "Mustard",
+      "variety": "Mustard",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 8359,
+      "maxPrice": 8584,
+      "modalPrice": 8560
+    },
+    {
+      "state": "Rajasthan",
       "district": "Jhalawar",
       "market": "Iklera APMC",
       "commodity": "Mustard",
@@ -29620,7 +30104,7 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Mustard",
       "variety": "Mustard",
@@ -29672,6 +30156,17 @@
       "minPrice": 8205,
       "maxPrice": 8205,
       "modalPrice": 8205
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Chittorgarh",
+      "market": "Nimbahera APMC",
+      "commodity": "Mustard",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 8280,
+      "maxPrice": 8570,
+      "modalPrice": 8420
     },
     {
       "state": "Rajasthan",
@@ -30247,7 +30742,7 @@
     },
     {
       "state": "Madhya Pradesh",
-      "district": "Jogulamba Gadwal",
+      "district": "Bhind",
       "market": "Alampur APMC",
       "commodity": "Sesamum(Sesame,Gingelly,Til)",
       "variety": "Sesame",
@@ -30276,7 +30771,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 12000,
       "maxPrice": 13000,
-      "modalPrice": 13000
+      "modalPrice": 12500
     },
     {
       "state": "Madhya Pradesh",
@@ -30297,7 +30792,7 @@
       "variety": "Sesame",
       "arrivalDate": "2026-12-15",
       "minPrice": 11900,
-      "maxPrice": 14050,
+      "maxPrice": 14400,
       "modalPrice": 11900
     },
     {
@@ -30387,6 +30882,17 @@
       "minPrice": 12995,
       "maxPrice": 14740,
       "modalPrice": 14740
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Morena",
+      "market": "Sabalgarh APMC",
+      "commodity": "Sesamum(Sesame,Gingelly,Til)",
+      "variety": "Sesame",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 14965,
+      "maxPrice": 14965,
+      "modalPrice": 14965
     },
     {
       "state": "Madhya Pradesh",
@@ -30522,7 +31028,7 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Sesamum(Sesame,Gingelly,Til)",
       "variety": "Sesame",
@@ -30912,7 +31418,7 @@
       "commodity": "Soyabean",
       "variety": "Soyabeen",
       "arrivalDate": "2026-12-15",
-      "minPrice": 7195,
+      "minPrice": 6505,
       "maxPrice": 7285,
       "modalPrice": 7285
     },
@@ -30947,7 +31453,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 4600,
       "maxPrice": 8235,
-      "modalPrice": 7300
+      "modalPrice": 7370
     },
     {
       "state": "Madhya Pradesh",
@@ -30968,8 +31474,8 @@
       "variety": "Soyabeen",
       "arrivalDate": "2026-12-15",
       "minPrice": 7050,
-      "maxPrice": 7299,
-      "modalPrice": 7299
+      "maxPrice": 7371,
+      "modalPrice": 7371
     },
     {
       "state": "Madhya Pradesh",
@@ -31006,7 +31512,7 @@
     },
     {
       "state": "Madhya Pradesh",
-      "district": "Sagar",
+      "district": "Banda",
       "market": "Banda APMC",
       "commodity": "Soyabean",
       "variety": "Soyabeen",
@@ -31022,7 +31528,7 @@
       "commodity": "Soyabean",
       "variety": "Soyabeen",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6801,
+      "minPrice": 6776,
       "maxPrice": 7300,
       "modalPrice": 7150
     },
@@ -31034,8 +31540,8 @@
       "variety": "Soyabeen",
       "arrivalDate": "2026-12-15",
       "minPrice": 6100,
-      "maxPrice": 7160,
-      "modalPrice": 7160
+      "maxPrice": 7165,
+      "modalPrice": 7165
     },
     {
       "state": "Madhya Pradesh",
@@ -31088,9 +31594,9 @@
       "commodity": "Soyabean",
       "variety": "Soyabeen",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6641,
+      "minPrice": 6300,
       "maxPrice": 7200,
-      "modalPrice": 7200
+      "modalPrice": 7076
     },
     {
       "state": "Madhya Pradesh",
@@ -31155,8 +31661,8 @@
       "variety": "Soyabeen",
       "arrivalDate": "2026-12-15",
       "minPrice": 7000,
-      "maxPrice": 7075,
-      "modalPrice": 7075
+      "maxPrice": 7100,
+      "modalPrice": 7100
     },
     {
       "state": "Madhya Pradesh",
@@ -31210,7 +31716,7 @@
       "variety": "Soyabeen",
       "arrivalDate": "2026-12-15",
       "minPrice": 3905,
-      "maxPrice": 7270,
+      "maxPrice": 7415,
       "modalPrice": 7175
     },
     {
@@ -31256,6 +31762,17 @@
       "minPrice": 7105,
       "maxPrice": 7210,
       "modalPrice": 7210
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Sagar",
+      "market": "Gadakota APMC",
+      "commodity": "Soyabean",
+      "variety": "Soyabeen",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6805,
+      "maxPrice": 7255,
+      "modalPrice": 7255
     },
     {
       "state": "Madhya Pradesh",
@@ -31397,7 +31914,7 @@
       "variety": "Soyabeen",
       "arrivalDate": "2026-12-15",
       "minPrice": 4801,
-      "maxPrice": 7261,
+      "maxPrice": 7350,
       "modalPrice": 7200
     },
     {
@@ -31410,6 +31927,17 @@
       "minPrice": 2220,
       "maxPrice": 7370,
       "modalPrice": 7285
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Ashoknagar",
+      "market": "Isagarh APMC",
+      "commodity": "Soyabean",
+      "variety": "Soyabeen",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 7040,
+      "maxPrice": 7040,
+      "modalPrice": 7040
     },
     {
       "state": "Madhya Pradesh",
@@ -31666,6 +32194,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Guna",
+      "market": "Kumbhraj APMC",
+      "commodity": "Soyabean",
+      "variety": "Soyabeen",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 7150,
+      "maxPrice": 7340,
+      "modalPrice": 7340
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Rajgarh",
       "market": "Kurawar APMC",
       "commodity": "Soyabean",
@@ -31674,6 +32213,17 @@
       "minPrice": 1800,
       "maxPrice": 7400,
       "modalPrice": 7250
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Vidisha",
+      "market": "Lateri APMC",
+      "commodity": "Soyabean",
+      "variety": "Soyabeen",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 7180,
+      "maxPrice": 7180,
+      "modalPrice": 7180
     },
     {
       "state": "Madhya Pradesh",
@@ -31759,7 +32309,7 @@
       "commodity": "Soyabean",
       "variety": "Soyabeen",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6600,
+      "minPrice": 1100,
       "maxPrice": 7401,
       "modalPrice": 7000
     },
@@ -32051,6 +32601,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Satna",
+      "market": "Satna APMC",
+      "commodity": "Soyabean",
+      "variety": "Soyabeen",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6955,
+      "maxPrice": 6955,
+      "modalPrice": 6955
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Sehore",
       "market": "Sehore APMC",
       "commodity": "Soyabean",
@@ -32177,9 +32738,9 @@
       "commodity": "Soyabean",
       "variety": "Soyabeen",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6510,
-      "maxPrice": 7235,
-      "modalPrice": 7200
+      "minPrice": 6470,
+      "maxPrice": 7238,
+      "modalPrice": 7166
     },
     {
       "state": "Madhya Pradesh",
@@ -32288,7 +32849,7 @@
       "variety": "Soyabeen",
       "arrivalDate": "2026-12-15",
       "minPrice": 1800,
-      "maxPrice": 7560,
+      "maxPrice": 7599,
       "modalPrice": 7400
     },
     {
@@ -32301,6 +32862,17 @@
       "minPrice": 7275,
       "maxPrice": 7400,
       "modalPrice": 7400
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Umariya",
+      "market": "Umariya APMC",
+      "commodity": "Soyabean",
+      "variety": "Soyabeen",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 7000,
+      "maxPrice": 7000,
+      "modalPrice": 7000
     },
     {
       "state": "Madhya Pradesh",
@@ -33174,6 +33746,17 @@
     {
       "state": "Maharashtra",
       "district": "Yavatmal",
+      "market": "Ramdev Krushi Bazaar, Digras road, Manora, Dist Washim",
+      "commodity": "Soyabean",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6900,
+      "maxPrice": 7200,
+      "modalPrice": 6990
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Yavatmal",
       "market": "Shekari Krushi Khajgi Bazar, Arni, Dist Yavatmal",
       "commodity": "Soyabean",
       "variety": "Yellow",
@@ -33316,7 +33899,7 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Soyabean",
       "variety": "Local",
@@ -33346,6 +33929,17 @@
       "minPrice": 7150,
       "maxPrice": 7150,
       "modalPrice": 7150
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Chittorgarh",
+      "market": "Nimbahera APMC",
+      "commodity": "Soyabean",
+      "variety": "Soyabeen",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6500,
+      "maxPrice": 7250,
+      "modalPrice": 6950
     },
     {
       "state": "Rajasthan",
@@ -34306,7 +34900,7 @@
     },
     {
       "state": "Madhya Pradesh",
-      "district": "Jogulamba Gadwal",
+      "district": "Bhind",
       "market": "Alampur APMC",
       "commodity": "Bajra(Pearl Millet/Cumbu)",
       "variety": "Millet",
@@ -34325,6 +34919,17 @@
       "minPrice": 2550,
       "maxPrice": 2550,
       "modalPrice": 2550
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Shivpuri",
+      "market": "Barad APMC",
+      "commodity": "Bajra(Pearl Millet/Cumbu)",
+      "variety": "Millet",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2521,
+      "maxPrice": 2526,
+      "modalPrice": 2526
     },
     {
       "state": "Madhya Pradesh",
@@ -34443,8 +35048,8 @@
       "commodity": "Bajra(Pearl Millet/Cumbu)",
       "variety": "Millet",
       "arrivalDate": "2026-12-15",
-      "minPrice": 2583,
-      "maxPrice": 2599,
+      "minPrice": 2550,
+      "maxPrice": 2752,
       "modalPrice": 2599
     },
     {
@@ -34812,7 +35417,7 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Bajra(Pearl Millet/Cumbu)",
       "variety": "Local",
@@ -35010,6 +35615,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Chhatarpur",
+      "market": "Chhatarpur APMC",
+      "commodity": "Barley(Jau)",
+      "variety": "Barley",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2800,
+      "maxPrice": 2800,
+      "modalPrice": 2800
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Katni",
       "market": "Katni APMC",
       "commodity": "Barley(Jau)",
@@ -35098,7 +35714,7 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Barley(Jau)",
       "variety": "Local",
@@ -35106,6 +35722,17 @@
       "minPrice": 2950,
       "maxPrice": 2950,
       "modalPrice": 2950
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Chittorgarh",
+      "market": "Nimbahera APMC",
+      "commodity": "Barley(Jau)",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2900,
+      "maxPrice": 3140,
+      "modalPrice": 3040
     },
     {
       "state": "Rajasthan",
@@ -35175,7 +35802,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Grapes",
       "variety": "Green",
@@ -35912,6 +36539,17 @@
     },
     {
       "state": "Maharashtra",
+      "district": "Nagpur",
+      "market": "APMC Mandhal",
+      "commodity": "Chili Red",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 10000,
+      "maxPrice": 20000,
+      "modalPrice": 15000
+    },
+    {
+      "state": "Maharashtra",
       "district": "Mumbai",
       "market": "APMC Mumbai",
       "commodity": "Chili Red",
@@ -36000,7 +36638,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Ginger(Dry)",
       "variety": "Vegitable-fresh",
@@ -36308,7 +36946,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Garlic",
       "variety": "Garlic",
@@ -36693,6 +37331,28 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Mandsaur",
+      "market": "Daloda APMC",
+      "commodity": "Garlic",
+      "variety": "Garlic-Organic",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 9001,
+      "maxPrice": 16580,
+      "modalPrice": 16580
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Sagar",
+      "market": "Deori APMC",
+      "commodity": "Garlic",
+      "variety": "Garlic",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2500,
+      "maxPrice": 14100,
+      "modalPrice": 2500
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Sehore",
       "market": "Ichhawar APMC",
       "commodity": "Garlic",
@@ -36755,7 +37415,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2251,
       "maxPrice": 14850,
-      "modalPrice": 8501
+      "modalPrice": 8100
     },
     {
       "state": "Madhya Pradesh",
@@ -36777,7 +37437,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2000,
       "maxPrice": 24000,
-      "modalPrice": 11000
+      "modalPrice": 6000
     },
     {
       "state": "Madhya Pradesh",
@@ -36789,6 +37449,17 @@
       "minPrice": 6910,
       "maxPrice": 10770,
       "modalPrice": 7630
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Rajgarh",
+      "market": "Narsinghgarh APMC",
+      "commodity": "Garlic",
+      "variety": "Garlic",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2300,
+      "maxPrice": 17800,
+      "modalPrice": 13000
     },
     {
       "state": "Madhya Pradesh",
@@ -36896,9 +37567,9 @@
       "commodity": "Garlic",
       "variety": "Garlic",
       "arrivalDate": "2026-12-15",
-      "minPrice": 7700,
-      "maxPrice": 14301,
-      "modalPrice": 9000
+      "minPrice": 6000,
+      "maxPrice": 15900,
+      "modalPrice": 11500
     },
     {
       "state": "Madhya Pradesh",
@@ -36964,7 +37635,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 2050,
       "maxPrice": 13500,
-      "modalPrice": 10500
+      "modalPrice": 5000
     },
     {
       "state": "Madhya Pradesh",
@@ -36986,7 +37657,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 500,
       "maxPrice": 14010,
-      "modalPrice": 5500
+      "modalPrice": 5000
     },
     {
       "state": "Maharashtra",
@@ -37111,7 +37782,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Garlic",
       "variety": "Garlic",
@@ -37254,7 +37925,7 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Garlic",
       "variety": "Other",
@@ -38255,7 +38926,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Garlic",
       "variety": "Other",
@@ -39234,7 +39905,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Onion",
       "variety": "Onion",
@@ -39267,7 +39938,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kaithal",
+      "district": "Siwan",
       "market": "Siwan APMC",
       "commodity": "Onion",
       "variety": "Other",
@@ -40165,7 +40836,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 374,
       "maxPrice": 2600,
-      "modalPrice": 2125
+      "modalPrice": 2290
     },
     {
       "state": "Madhya Pradesh",
@@ -40176,7 +40847,7 @@
       "arrivalDate": "2026-12-15",
       "minPrice": 1154,
       "maxPrice": 2399,
-      "modalPrice": 2200
+      "modalPrice": 2324
     },
     {
       "state": "Madhya Pradesh",
@@ -40262,9 +40933,9 @@
       "commodity": "Onion",
       "variety": "Onion",
       "arrivalDate": "2026-12-15",
-      "minPrice": 1351,
-      "maxPrice": 2300,
-      "modalPrice": 1963
+      "minPrice": 200,
+      "maxPrice": 6711,
+      "modalPrice": 1560
     },
     {
       "state": "Madhya Pradesh",
@@ -40427,9 +41098,9 @@
       "commodity": "Onion",
       "variety": "Onion",
       "arrivalDate": "2026-12-15",
-      "minPrice": 1454,
+      "minPrice": 210,
       "maxPrice": 2354,
-      "modalPrice": 2100
+      "modalPrice": 1800
     },
     {
       "state": "Madhya Pradesh",
@@ -40441,6 +41112,17 @@
       "minPrice": 402,
       "maxPrice": 2171,
       "modalPrice": 1900
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Mandsaur",
+      "market": "Sitamau APMC",
+      "commodity": "Onion",
+      "variety": "Onion",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 200,
+      "maxPrice": 2110,
+      "modalPrice": 1700
     },
     {
       "state": "Madhya Pradesh",
@@ -41247,7 +41929,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Onion",
       "variety": "Other",
@@ -41332,6 +42014,17 @@
       "minPrice": 2300,
       "maxPrice": 2700,
       "modalPrice": 2500
+    },
+    {
+      "state": "Punjab",
+      "district": "Hoshiarpur",
+      "market": "Mukerian(Talwara) APMC",
+      "commodity": "Onion",
+      "variety": "Onion",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2500,
+      "maxPrice": 3500,
+      "modalPrice": 3000
     },
     {
       "state": "Punjab",
@@ -43448,6 +44141,17 @@
     {
       "state": "Telangana",
       "district": "Hyderabad",
+      "market": "Alwal,RBZ",
+      "commodity": "Onion",
+      "variety": "Onion",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4000,
+      "maxPrice": 4000,
+      "modalPrice": 4000
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
       "market": "Gudimalkapur APMC",
       "commodity": "Onion",
       "variety": "Onion",
@@ -43689,7 +44393,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Onion",
       "variety": "Other",
@@ -44987,6 +45691,17 @@
     },
     {
       "state": "Haryana",
+      "district": "Kurukshetra",
+      "market": "Pipli APMC",
+      "commodity": "Potato",
+      "variety": "Potato",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 505,
+      "maxPrice": 1010,
+      "modalPrice": 775
+    },
+    {
+      "state": "Haryana",
       "district": "Kaithal",
       "market": "Pundri APMC",
       "commodity": "Potato",
@@ -45053,7 +45768,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Potato",
       "variety": "Potato",
@@ -45086,7 +45801,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kaithal",
+      "district": "Siwan",
       "market": "Siwan APMC",
       "commodity": "Potato",
       "variety": "Other",
@@ -46538,7 +47253,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Potato",
       "variety": "Potato",
@@ -46634,6 +47349,17 @@
       "minPrice": 1100,
       "maxPrice": 1300,
       "modalPrice": 1200
+    },
+    {
+      "state": "Punjab",
+      "district": "Hoshiarpur",
+      "market": "Mukerian(Talwara) APMC",
+      "commodity": "Potato",
+      "variety": "Potato",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1000,
+      "maxPrice": 2000,
+      "modalPrice": 1500
     },
     {
       "state": "Punjab",
@@ -48596,6 +49322,17 @@
     {
       "state": "Telangana",
       "district": "Hyderabad",
+      "market": "Alwal,RBZ",
+      "commodity": "Potato",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1800,
+      "maxPrice": 1800,
+      "modalPrice": 1800
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
       "market": "Bowenpally APMC",
       "commodity": "Potato",
       "variety": "Potato",
@@ -48991,7 +49728,7 @@
     },
     {
       "state": "Uttar Pradesh",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Potato",
       "variety": "Other",
@@ -49200,7 +49937,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Potato",
       "variety": "Other",
@@ -49233,7 +49970,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Maihar",
+      "district": "Nanital",
       "market": "Ramnagar APMC",
       "commodity": "Potato",
       "variety": "Other",
@@ -49959,7 +50696,7 @@
     },
     {
       "state": "Karnataka",
-      "district": "Tirupathi",
+      "district": "Dakshina Kannada",
       "market": "Puttur APMC",
       "commodity": "Black pepper",
       "variety": "Black Pepper",
@@ -50564,7 +51301,7 @@
     },
     {
       "state": "Assam",
-      "district": "Darrang",
+      "district": "Khurda",
       "market": "Balugaon APMC",
       "commodity": "Brinjal",
       "variety": "Brinjal",
@@ -51290,7 +52027,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Brinjal",
       "variety": "Brinjal",
@@ -51301,7 +52038,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kaithal",
+      "district": "Siwan",
       "market": "Siwan APMC",
       "commodity": "Brinjal",
       "variety": "Other",
@@ -51719,6 +52456,17 @@
     },
     {
       "state": "Kerala",
+      "district": "Alappuzha",
+      "market": "Aroor Market",
+      "commodity": "Brinjal",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4500,
+      "maxPrice": 4700,
+      "modalPrice": 4600
+    },
+    {
+      "state": "Kerala",
       "district": "Kottayam",
       "market": "Athirampuzha Market",
       "commodity": "Brinjal",
@@ -51804,6 +52552,17 @@
       "minPrice": 3800,
       "maxPrice": 4200,
       "modalPrice": 4000
+    },
+    {
+      "state": "Kerala",
+      "district": "Wayanad",
+      "market": "Kalpetta Market",
+      "commodity": "Brinjal",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2000,
+      "maxPrice": 2200,
+      "modalPrice": 2100
     },
     {
       "state": "Kerala",
@@ -52596,6 +53355,17 @@
       "minPrice": 1000,
       "maxPrice": 2000,
       "modalPrice": 1500
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
+      "market": "Junnar(Otur)",
+      "commodity": "Brinjal",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1000,
+      "maxPrice": 4000,
+      "modalPrice": 3000
     },
     {
       "state": "Maharashtra",
@@ -55427,6 +56197,17 @@
     {
       "state": "Telangana",
       "district": "Hyderabad",
+      "market": "Alwal,RBZ",
+      "commodity": "Brinjal",
+      "variety": "Brinjal",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2800,
+      "maxPrice": 2800,
+      "modalPrice": 2800
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
       "market": "Bowenpally APMC",
       "commodity": "Brinjal",
       "variety": "Brinjal",
@@ -55910,7 +56691,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Brinjal",
       "variety": "Other",
@@ -57021,7 +57802,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Cauliflower",
       "variety": "Cauliflower",
@@ -57043,7 +57824,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kaithal",
+      "district": "Siwan",
       "market": "Siwan APMC",
       "commodity": "Cauliflower",
       "variety": "Other",
@@ -57392,6 +58173,17 @@
       "minPrice": 5500,
       "maxPrice": 6500,
       "modalPrice": 6000
+    },
+    {
+      "state": "Kerala",
+      "district": "Alappuzha",
+      "market": "Aroor Market",
+      "commodity": "Cauliflower",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 5000,
+      "maxPrice": 5200,
+      "modalPrice": 5100
     },
     {
       "state": "Kerala",
@@ -58078,6 +58870,17 @@
     {
       "state": "Maharashtra",
       "district": "Pune",
+      "market": "Junnar(Otur)",
+      "commodity": "Cauliflower",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 300,
+      "maxPrice": 1150,
+      "modalPrice": 900
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
       "market": "Pune(Manjri)",
       "commodity": "Cauliflower",
       "variety": "Other",
@@ -58283,6 +59086,17 @@
       "minPrice": 3000,
       "maxPrice": 3500,
       "modalPrice": 3200
+    },
+    {
+      "state": "Odisha",
+      "district": "Sambalpur",
+      "market": "Gosala APMC",
+      "commodity": "Cauliflower",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1540,
+      "maxPrice": 1600,
+      "modalPrice": 1570
     },
     {
       "state": "Odisha",
@@ -58693,7 +59507,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Cauliflower",
       "variety": "Other",
@@ -58822,6 +59636,17 @@
       "minPrice": 1000,
       "maxPrice": 1200,
       "modalPrice": 1100
+    },
+    {
+      "state": "Punjab",
+      "district": "Hoshiarpur",
+      "market": "Mukerian(Talwara) APMC",
+      "commodity": "Cauliflower",
+      "variety": "Cauliflower",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1000,
+      "maxPrice": 1400,
+      "modalPrice": 1200
     },
     {
       "state": "Punjab",
@@ -60728,7 +61553,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Cauliflower",
       "variety": "Other",
@@ -60772,7 +61597,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Maihar",
+      "district": "Nanital",
       "market": "Ramnagar APMC",
       "commodity": "Cauliflower",
       "variety": "Other",
@@ -61213,12 +62038,23 @@
     {
       "state": "Madhya Pradesh",
       "district": "Guna",
+      "market": "Binaganj APMC",
+      "commodity": "Coriander(Leaves)",
+      "variety": "Coriander",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 13550,
+      "maxPrice": 13750,
+      "modalPrice": 13750
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Guna",
       "market": "Guna APMC",
       "commodity": "Coriander(Leaves)",
       "variety": "Coriander",
       "arrivalDate": "2026-12-15",
       "minPrice": 7600,
-      "maxPrice": 14125,
+      "maxPrice": 14300,
       "modalPrice": 13750
     },
     {
@@ -64479,7 +65315,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Mousambi(Sweet Lime)",
       "variety": "Mousambi",
@@ -65106,7 +65942,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Papaya",
       "variety": "Papaya",
@@ -66789,7 +67625,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Papaya",
       "variety": "Other",
@@ -66888,7 +67724,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Water Melon",
       "variety": "Water Melon",
@@ -67053,7 +67889,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Water Melon",
       "variety": "Water Melon",
@@ -67532,8 +68368,8 @@
       "variety": "Jaggery",
       "arrivalDate": "2026-12-15",
       "minPrice": 4475,
-      "maxPrice": 4511,
-      "modalPrice": 4511
+      "maxPrice": 4675,
+      "modalPrice": 4675
     },
     {
       "state": "Madhya Pradesh",
@@ -67543,8 +68379,8 @@
       "variety": "Jaggery",
       "arrivalDate": "2026-12-15",
       "minPrice": 3901,
-      "maxPrice": 4421,
-      "modalPrice": 4200
+      "maxPrice": 4481,
+      "modalPrice": 4210
     },
     {
       "state": "Madhya Pradesh",
@@ -67790,6 +68626,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Chhatarpur",
+      "market": "Bijawar APMC",
+      "commodity": "Green Peas",
+      "variety": "Pea",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2125,
+      "maxPrice": 4400,
+      "modalPrice": 4400
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Mandsaur",
       "market": "Daloda APMC",
       "commodity": "Green Peas",
@@ -67807,7 +68654,7 @@
       "variety": "Pea",
       "arrivalDate": "2026-12-15",
       "minPrice": 2200,
-      "maxPrice": 4460,
+      "maxPrice": 4465,
       "modalPrice": 4110
     },
     {
@@ -67873,8 +68720,8 @@
       "variety": "Pea",
       "arrivalDate": "2026-12-15",
       "minPrice": 3800,
-      "maxPrice": 3850,
-      "modalPrice": 3850
+      "maxPrice": 4100,
+      "modalPrice": 4100
     },
     {
       "state": "Madhya Pradesh",
@@ -67908,6 +68755,17 @@
       "minPrice": 3300,
       "maxPrice": 3300,
       "modalPrice": 3300
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Mandsaur",
+      "market": "Mandsaur APMC",
+      "commodity": "Green Peas",
+      "variety": "Pea",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2912,
+      "maxPrice": 3372,
+      "modalPrice": 2953
     },
     {
       "state": "Madhya Pradesh",
@@ -67952,6 +68810,17 @@
       "minPrice": 4180,
       "maxPrice": 4260,
       "modalPrice": 4260
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Damoh",
+      "market": "Patharia APMC",
+      "commodity": "Green Peas",
+      "variety": "Pea",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2675,
+      "maxPrice": 2755,
+      "modalPrice": 2755
     },
     {
       "state": "Madhya Pradesh",
@@ -68073,6 +68942,17 @@
       "minPrice": 3500,
       "maxPrice": 4000,
       "modalPrice": 3750
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
+      "market": "Junnar(Otur)",
+      "commodity": "Green Peas",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2000,
+      "maxPrice": 4500,
+      "modalPrice": 3500
     },
     {
       "state": "Maharashtra",
@@ -68994,7 +69874,7 @@
       "commodity": "Lentil(Masur)(Whole)",
       "variety": "Masur Dal",
       "arrivalDate": "2026-12-15",
-      "minPrice": 4801,
+      "minPrice": 4201,
       "maxPrice": 5599,
       "modalPrice": 5000
     },
@@ -69006,8 +69886,8 @@
       "variety": "Masur Dal",
       "arrivalDate": "2026-12-15",
       "minPrice": 5275,
-      "maxPrice": 5311,
-      "modalPrice": 5311
+      "maxPrice": 5400,
+      "modalPrice": 5400
     },
     {
       "state": "Madhya Pradesh",
@@ -69017,8 +69897,8 @@
       "variety": "Masur Dal",
       "arrivalDate": "2026-12-15",
       "minPrice": 5500,
-      "maxPrice": 5700,
-      "modalPrice": 5700
+      "maxPrice": 6300,
+      "modalPrice": 6300
     },
     {
       "state": "Madhya Pradesh",
@@ -69033,14 +69913,25 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Narsinghpur",
+      "market": "Narsinghpur APMC",
+      "commodity": "Lentil(Masur)(Whole)",
+      "variety": "Local",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4111,
+      "maxPrice": 4111,
+      "modalPrice": 4111
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Rajgarh",
       "market": "Pachaur APMC",
       "commodity": "Lentil(Masur)(Whole)",
       "variety": "Masur Dal",
       "arrivalDate": "2026-12-15",
       "minPrice": 3700,
-      "maxPrice": 5780,
-      "modalPrice": 5780
+      "maxPrice": 5855,
+      "modalPrice": 5855
     },
     {
       "state": "Madhya Pradesh",
@@ -69096,6 +69987,17 @@
       "minPrice": 5455,
       "maxPrice": 5550,
       "modalPrice": 5550
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Satna",
+      "market": "Satna APMC",
+      "commodity": "Lentil(Masur)(Whole)",
+      "variety": "Masur Dal",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4600,
+      "maxPrice": 5200,
+      "modalPrice": 5200
     },
     {
       "state": "Madhya Pradesh",
@@ -69699,7 +70601,7 @@
       "variety": "Arhar Dal(Tur)",
       "arrivalDate": "2026-12-15",
       "minPrice": 5000,
-      "maxPrice": 8810,
+      "maxPrice": 9100,
       "modalPrice": 8810
     },
     {
@@ -69781,6 +70683,17 @@
     },
     {
       "state": "Madhya Pradesh",
+      "district": "Morena",
+      "market": "Sabalgarh APMC",
+      "commodity": "Red gram/Arhar/Tur(whole)",
+      "variety": "Arhar Dal(Tur)",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 8195,
+      "maxPrice": 8235,
+      "modalPrice": 8195
+    },
+    {
+      "state": "Madhya Pradesh",
       "district": "Shivamogga",
       "market": "Sagar APMC",
       "commodity": "Red gram/Arhar/Tur(whole)",
@@ -69798,6 +70711,17 @@
       "variety": "Arhar Dal(Tur)",
       "arrivalDate": "2026-12-15",
       "minPrice": 4300,
+      "maxPrice": 7700,
+      "modalPrice": 7700
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Badwani",
+      "market": "Sendhwa APMC",
+      "commodity": "Red gram/Arhar/Tur(whole)",
+      "variety": "Arhar Dal(Tur)",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 7655,
       "maxPrice": 7700,
       "modalPrice": 7700
     },
@@ -70083,9 +71007,9 @@
       "commodity": "Red gram/Arhar/Tur(whole)",
       "variety": "Other",
       "arrivalDate": "2026-12-15",
-      "minPrice": 8500,
-      "maxPrice": 10127,
-      "modalPrice": 9500
+      "minPrice": 9000,
+      "maxPrice": 9100,
+      "modalPrice": 9100
     },
     {
       "state": "Maharashtra",
@@ -70952,9 +71876,9 @@
       "commodity": "Methi Seeds",
       "variety": "Methiseeds",
       "arrivalDate": "2026-12-15",
-      "minPrice": 6900,
+      "minPrice": 5000,
       "maxPrice": 10000,
-      "modalPrice": 7700
+      "modalPrice": 8000
     },
     {
       "state": "Madhya Pradesh",
@@ -71013,7 +71937,7 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Methi Seeds",
       "variety": "Other",
@@ -71200,7 +72124,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kaithal",
+      "district": "Siwan",
       "market": "Siwan APMC",
       "commodity": "Methi(Leaves)",
       "variety": "Other",
@@ -71607,6 +72531,17 @@
     },
     {
       "state": "Kerala",
+      "district": "Alappuzha",
+      "market": "Aroor Market",
+      "commodity": "Ashgourd",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2600,
+      "maxPrice": 2800,
+      "modalPrice": 2700
+    },
+    {
+      "state": "Kerala",
       "district": "Kottayam",
       "market": "Athirampuzha Market",
       "commodity": "Ashgourd",
@@ -71692,6 +72627,17 @@
       "minPrice": 2400,
       "maxPrice": 2800,
       "modalPrice": 2600
+    },
+    {
+      "state": "Kerala",
+      "district": "Wayanad",
+      "market": "Kalpetta Market",
+      "commodity": "Ashgourd",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1100,
+      "maxPrice": 1300,
+      "modalPrice": 1200
     },
     {
       "state": "Kerala",
@@ -73741,7 +74687,7 @@
     },
     {
       "state": "Assam",
-      "district": "Darrang",
+      "district": "Khurda",
       "market": "Balugaon APMC",
       "commodity": "Bhindi(Ladies Finger)",
       "variety": "Bhindi",
@@ -74258,6 +75204,17 @@
     },
     {
       "state": "Kerala",
+      "district": "Alappuzha",
+      "market": "Aroor Market",
+      "commodity": "Bhindi(Ladies Finger)",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4000,
+      "maxPrice": 4200,
+      "modalPrice": 4100
+    },
+    {
+      "state": "Kerala",
       "district": "Kottayam",
       "market": "Athirampuzha Market",
       "commodity": "Bhindi(Ladies Finger)",
@@ -74343,6 +75300,17 @@
       "minPrice": 3800,
       "maxPrice": 4200,
       "modalPrice": 4000
+    },
+    {
+      "state": "Kerala",
+      "district": "Wayanad",
+      "market": "Kalpetta Market",
+      "commodity": "Bhindi(Ladies Finger)",
+      "variety": "Bhindi",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2700,
+      "maxPrice": 2900,
+      "modalPrice": 2800
     },
     {
       "state": "Kerala",
@@ -75036,6 +76004,17 @@
       "minPrice": 2000,
       "maxPrice": 3000,
       "modalPrice": 2500
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
+      "market": "Junnar(Otur)",
+      "commodity": "Bhindi(Ladies Finger)",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2000,
+      "maxPrice": 4500,
+      "modalPrice": 3500
     },
     {
       "state": "Maharashtra",
@@ -77493,6 +78472,17 @@
     {
       "state": "Telangana",
       "district": "Hyderabad",
+      "market": "Alwal,RBZ",
+      "commodity": "Bhindi(Ladies Finger)",
+      "variety": "Bhindi",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4500,
+      "maxPrice": 4500,
+      "modalPrice": 4500
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
       "market": "Bowenpally APMC",
       "commodity": "Bhindi(Ladies Finger)",
       "variety": "Bhindi",
@@ -77712,7 +78702,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Bhindi(Ladies Finger)",
       "variety": "Other",
@@ -77767,7 +78757,7 @@
     },
     {
       "state": "Assam",
-      "district": "Darrang",
+      "district": "Khurda",
       "market": "Balugaon APMC",
       "commodity": "Bitter gourd",
       "variety": "Bitter Gourd",
@@ -78152,6 +79142,17 @@
     },
     {
       "state": "Kerala",
+      "district": "Alappuzha",
+      "market": "Aroor Market",
+      "commodity": "Bitter gourd",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 5800,
+      "maxPrice": 6000,
+      "modalPrice": 5900
+    },
+    {
+      "state": "Kerala",
       "district": "Kottayam",
       "market": "Athirampuzha Market",
       "commodity": "Bitter gourd",
@@ -78248,6 +79249,17 @@
       "minPrice": 4800,
       "maxPrice": 5200,
       "modalPrice": 5000
+    },
+    {
+      "state": "Kerala",
+      "district": "Wayanad",
+      "market": "Kalpetta Market",
+      "commodity": "Bitter gourd",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 3000,
+      "maxPrice": 3200,
+      "modalPrice": 3100
     },
     {
       "state": "Kerala",
@@ -80991,6 +82003,17 @@
     {
       "state": "Telangana",
       "district": "Hyderabad",
+      "market": "Alwal,RBZ",
+      "commodity": "Bitter gourd",
+      "variety": "Bitter Gourd",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 3800,
+      "maxPrice": 3800,
+      "modalPrice": 3800
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
       "market": "Bowenpally APMC",
       "commodity": "Bitter gourd",
       "variety": "Bitter Gourd",
@@ -81342,7 +82365,7 @@
     },
     {
       "state": "Assam",
-      "district": "Darrang",
+      "district": "Khurda",
       "market": "Balugaon APMC",
       "commodity": "Bottle gourd",
       "variety": "Bottle Gourd",
@@ -81771,7 +82794,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Bottle gourd",
       "variety": "Bottle Gourd",
@@ -84895,7 +85918,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Bottle gourd",
       "variety": "Other",
@@ -87349,6 +88372,17 @@
     {
       "state": "Telangana",
       "district": "Hyderabad",
+      "market": "Alwal,RBZ",
+      "commodity": "Cluster beans",
+      "variety": "Cluster Beans",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 3500,
+      "maxPrice": 3500,
+      "modalPrice": 3500
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
       "market": "Bowenpally APMC",
       "commodity": "Cluster beans",
       "variety": "Cluster Beans",
@@ -87524,7 +88558,7 @@
     },
     {
       "state": "Assam",
-      "district": "Darrang",
+      "district": "Khurda",
       "market": "Balugaon APMC",
       "commodity": "Green Chilli",
       "variety": "Green Chilly",
@@ -88019,7 +89053,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Green Chilli",
       "variety": "Green Chilly",
@@ -88041,7 +89075,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kaithal",
+      "district": "Siwan",
       "market": "Siwan APMC",
       "commodity": "Green Chilli",
       "variety": "Other",
@@ -88423,6 +89457,17 @@
       "minPrice": 6300,
       "maxPrice": 6700,
       "modalPrice": 6500
+    },
+    {
+      "state": "Kerala",
+      "district": "Wayanad",
+      "market": "Kalpetta Market",
+      "commodity": "Green Chilli",
+      "variety": "Green Chilly",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 3400,
+      "maxPrice": 3600,
+      "modalPrice": 3500
     },
     {
       "state": "Kerala",
@@ -88844,6 +89889,17 @@
     },
     {
       "state": "Maharashtra",
+      "district": "Nagpur",
+      "market": "APMC Bhiwapur",
+      "commodity": "Green Chilli",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 3501,
+      "maxPrice": 3501,
+      "modalPrice": 3501
+    },
+    {
+      "state": "Maharashtra",
       "district": "Jalgaon",
       "market": "APMC Bhusaval",
       "commodity": "Green Chilli",
@@ -89072,6 +90128,17 @@
       "minPrice": 1000,
       "maxPrice": 2000,
       "modalPrice": 1500
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
+      "market": "Junnar(Otur)",
+      "commodity": "Green Chilli",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 3000,
+      "maxPrice": 6000,
+      "modalPrice": 4500
     },
     {
       "state": "Maharashtra",
@@ -89339,7 +90406,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Green Chilli",
       "variety": "Other",
@@ -91551,6 +92618,17 @@
     {
       "state": "Telangana",
       "district": "Hyderabad",
+      "market": "Alwal,RBZ",
+      "commodity": "Green Chilli",
+      "variety": "Green Chilly",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4500,
+      "maxPrice": 4500,
+      "modalPrice": 4500
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
       "market": "Bowenpally APMC",
       "commodity": "Green Chilli",
       "variety": "Green Chilly",
@@ -92012,7 +93090,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Green Chilli",
       "variety": "Green Chilly",
@@ -92342,7 +93420,7 @@
     },
     {
       "state": "Assam",
-      "district": "Darrang",
+      "district": "Khurda",
       "market": "Balugaon APMC",
       "commodity": "Pumpkin",
       "variety": "Pumpkin",
@@ -92562,7 +93640,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Pumpkin",
       "variety": "Pumpkin",
@@ -92790,6 +93868,17 @@
       "minPrice": 2200,
       "maxPrice": 2600,
       "modalPrice": 2400
+    },
+    {
+      "state": "Kerala",
+      "district": "Wayanad",
+      "market": "Kalpetta Market",
+      "commodity": "Pumpkin",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1100,
+      "maxPrice": 1300,
+      "modalPrice": 1200
     },
     {
       "state": "Kerala",
@@ -93266,6 +94355,17 @@
     },
     {
       "state": "Odisha",
+      "district": "Sambalpur",
+      "market": "Gosala APMC",
+      "commodity": "Pumpkin",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 720,
+      "maxPrice": 740,
+      "modalPrice": 730
+    },
+    {
+      "state": "Odisha",
       "district": "Dhenkanal",
       "market": "Hindol APMC",
       "commodity": "Pumpkin",
@@ -93428,6 +94528,17 @@
       "minPrice": 1250,
       "maxPrice": 1650,
       "modalPrice": 1450
+    },
+    {
+      "state": "Odisha",
+      "district": "Kanker",
+      "market": "Sambalpur APMC",
+      "commodity": "Pumpkin",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 740,
+      "maxPrice": 760,
+      "modalPrice": 750
     },
     {
       "state": "Odisha",
@@ -95488,7 +96599,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Pumpkin",
       "variety": "Other",
@@ -95763,7 +96874,7 @@
     },
     {
       "state": "Assam",
-      "district": "Darrang",
+      "district": "Khurda",
       "market": "Balugaon APMC",
       "commodity": "Tomato",
       "variety": "Tomato",
@@ -96588,7 +97699,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Tomato",
       "variety": "Tomato",
@@ -96621,7 +97732,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kaithal",
+      "district": "Siwan",
       "market": "Siwan APMC",
       "commodity": "Tomato",
       "variety": "Other",
@@ -98106,6 +99217,17 @@
     },
     {
       "state": "Odisha",
+      "district": "Sambalpur",
+      "market": "Gosala APMC",
+      "commodity": "Tomato",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1600,
+      "maxPrice": 1640,
+      "modalPrice": 1620
+    },
+    {
+      "state": "Odisha",
       "district": "Rayagada",
       "market": "Gunpur APMC",
       "commodity": "Tomato",
@@ -98304,6 +99426,28 @@
     },
     {
       "state": "Odisha",
+      "district": "Sambalpur",
+      "market": "Sahaspur APMC",
+      "commodity": "Tomato",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1600,
+      "maxPrice": 1620,
+      "modalPrice": 1610
+    },
+    {
+      "state": "Odisha",
+      "district": "Kanker",
+      "market": "Sambalpur APMC",
+      "commodity": "Tomato",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1600,
+      "maxPrice": 1640,
+      "modalPrice": 1620
+    },
+    {
+      "state": "Odisha",
       "district": "Nayagarh",
       "market": "Sarankul APMC",
       "commodity": "Tomato",
@@ -98491,7 +99635,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Tomato",
       "variety": "Tomato",
@@ -98587,6 +99731,17 @@
       "minPrice": 1500,
       "maxPrice": 1700,
       "modalPrice": 1600
+    },
+    {
+      "state": "Punjab",
+      "district": "Hoshiarpur",
+      "market": "Mukerian(Talwara) APMC",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2000,
+      "maxPrice": 3000,
+      "modalPrice": 2500
     },
     {
       "state": "Punjab",
@@ -100813,6 +101968,17 @@
     {
       "state": "Telangana",
       "district": "Hyderabad",
+      "market": "Alwal,RBZ",
+      "commodity": "Tomato",
+      "variety": "Local",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1700,
+      "maxPrice": 1700,
+      "modalPrice": 1700
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
       "market": "Bowenpally APMC",
       "commodity": "Tomato",
       "variety": "Deshi",
@@ -101252,7 +102418,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Tomato",
       "variety": "Other",
@@ -101285,7 +102451,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Maihar",
+      "district": "Nanital",
       "market": "Ramnagar APMC",
       "commodity": "Tomato",
       "variety": "Other",
@@ -102594,7 +103760,7 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Corriander seed",
       "variety": "Other",
@@ -103042,6 +104208,17 @@
       "minPrice": 6200,
       "maxPrice": 6600,
       "modalPrice": 6400
+    },
+    {
+      "state": "Kerala",
+      "district": "Wayanad",
+      "market": "Kalpetta Market",
+      "commodity": "Banana - Green",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 3600,
+      "maxPrice": 3800,
+      "modalPrice": 3700
     },
     {
       "state": "Kerala",
@@ -105443,7 +106620,7 @@
     },
     {
       "state": "Assam",
-      "district": "Darrang",
+      "district": "Khurda",
       "market": "Balugaon APMC",
       "commodity": "Ginger(Green)",
       "variety": "Green Ginger",
@@ -106012,6 +107189,17 @@
       "minPrice": 7800,
       "maxPrice": 9200,
       "modalPrice": 9000
+    },
+    {
+      "state": "Kerala",
+      "district": "Wayanad",
+      "market": "Kalpetta Market",
+      "commodity": "Ginger(Green)",
+      "variety": "Green Ginger",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6700,
+      "maxPrice": 6900,
+      "modalPrice": 6800
     },
     {
       "state": "Kerala",
@@ -106587,7 +107775,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Ginger(Green)",
       "variety": "Other",
@@ -108303,7 +109491,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Ginger(Green)",
       "variety": "Other",
@@ -109898,7 +111086,7 @@
     },
     {
       "state": "Karnataka",
-      "district": "Tirupathi",
+      "district": "Dakshina Kannada",
       "market": "Puttur APMC",
       "commodity": "Arecanut(Betelnut/Supari)",
       "variety": "Cqca",
@@ -109909,7 +111097,7 @@
     },
     {
       "state": "Karnataka",
-      "district": "Tirupathi",
+      "district": "Dakshina Kannada",
       "market": "Puttur APMC",
       "commodity": "Arecanut(Betelnut/Supari)",
       "variety": "New Variety",
@@ -112615,7 +113803,7 @@
     },
     {
       "state": "Assam",
-      "district": "Darrang",
+      "district": "Khurda",
       "market": "Balugaon APMC",
       "commodity": "Cabbage",
       "variety": "Cabbage",
@@ -113165,7 +114353,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Cabbage",
       "variety": "Cabbage",
@@ -113187,7 +114375,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kaithal",
+      "district": "Siwan",
       "market": "Siwan APMC",
       "commodity": "Cabbage",
       "variety": "Other",
@@ -113547,6 +114735,17 @@
       "minPrice": 3800,
       "maxPrice": 5000,
       "modalPrice": 4400
+    },
+    {
+      "state": "Kerala",
+      "district": "Alappuzha",
+      "market": "Aroor Market",
+      "commodity": "Cabbage",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 3000,
+      "maxPrice": 3200,
+      "modalPrice": 3100
     },
     {
       "state": "Kerala",
@@ -114277,6 +115476,17 @@
     {
       "state": "Maharashtra",
       "district": "Pune",
+      "market": "Junnar(Otur)",
+      "commodity": "Cabbage",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 200,
+      "maxPrice": 400,
+      "modalPrice": 300
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
       "market": "Pune(Manjri)",
       "commodity": "Cabbage",
       "variety": "Other",
@@ -114793,7 +116003,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Cabbage",
       "variety": "Other",
@@ -116488,6 +117698,17 @@
     {
       "state": "Telangana",
       "district": "Hyderabad",
+      "market": "Alwal,RBZ",
+      "commodity": "Cabbage",
+      "variety": "Cabbage",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1100,
+      "maxPrice": 1100,
+      "modalPrice": 1100
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
       "market": "Bowenpally APMC",
       "commodity": "Cabbage",
       "variety": "Cabbage",
@@ -116905,7 +118126,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Cabbage",
       "variety": "Other",
@@ -117532,7 +118753,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Carrot",
       "variety": "Carrot",
@@ -117554,7 +118775,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kaithal",
+      "district": "Siwan",
       "market": "Siwan APMC",
       "commodity": "Carrot",
       "variety": "Other",
@@ -117925,6 +119146,17 @@
       "minPrice": 6400,
       "maxPrice": 9000,
       "modalPrice": 7700
+    },
+    {
+      "state": "Kerala",
+      "district": "Alappuzha",
+      "market": "Aroor Market",
+      "commodity": "Carrot",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4800,
+      "maxPrice": 5000,
+      "modalPrice": 4900
     },
     {
       "state": "Kerala",
@@ -118676,7 +119908,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Carrot",
       "variety": "Carrot",
@@ -118783,6 +120015,17 @@
       "minPrice": 1500,
       "maxPrice": 2500,
       "modalPrice": 2000
+    },
+    {
+      "state": "Punjab",
+      "district": "Hoshiarpur",
+      "market": "Mukerian(Talwara) APMC",
+      "commodity": "Carrot",
+      "variety": "Carrot",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2000,
+      "maxPrice": 3000,
+      "modalPrice": 2500
     },
     {
       "state": "Punjab",
@@ -120470,6 +121713,17 @@
     {
       "state": "Telangana",
       "district": "Hyderabad",
+      "market": "Alwal,RBZ",
+      "commodity": "Carrot",
+      "variety": "Carrot",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2300,
+      "maxPrice": 2300,
+      "modalPrice": 2300
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
       "market": "Bowenpally APMC",
       "commodity": "Carrot",
       "variety": "Carrot",
@@ -120733,7 +121987,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Carrot",
       "variety": "Other",
@@ -121173,7 +122427,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Sweet Potato",
       "variety": "Sweet Potato",
@@ -121382,7 +122636,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Sweet Potato",
       "variety": "Sweet Potato",
@@ -122669,7 +123923,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Guava",
       "variety": "Guava",
@@ -123120,7 +124374,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Guava",
       "variety": "Guava",
@@ -124385,7 +125639,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Guava",
       "variety": "Other",
@@ -125364,7 +126618,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Pomegranate",
       "variety": "Pomogranate",
@@ -125716,6 +126970,17 @@
     },
     {
       "state": "Maharashtra",
+      "district": "Nashik",
+      "market": "Premium Krushi Utpanna Bazar, Nashik",
+      "commodity": "Pomegranate",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 500,
+      "maxPrice": 13000,
+      "modalPrice": 4800
+    },
+    {
+      "state": "Maharashtra",
       "district": "Pune",
       "market": "Pune(Manjri)",
       "commodity": "Pomegranate",
@@ -125782,7 +127047,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Pomegranate",
       "variety": "Other",
@@ -126244,7 +127509,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Pomegranate",
       "variety": "Other",
@@ -126582,6 +127847,17 @@
       "minPrice": 6200,
       "maxPrice": 8000,
       "modalPrice": 7100
+    },
+    {
+      "state": "Kerala",
+      "district": "Alappuzha",
+      "market": "Aroor Market",
+      "commodity": "Beetroot",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 5000,
+      "maxPrice": 5200,
+      "modalPrice": 5100
     },
     {
       "state": "Kerala",
@@ -126982,6 +128258,17 @@
     {
       "state": "Maharashtra",
       "district": "Pune",
+      "market": "Junnar(Otur)",
+      "commodity": "Beetroot",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1000,
+      "maxPrice": 2900,
+      "modalPrice": 2200
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
       "market": "Pune(Moshi)",
       "commodity": "Beetroot",
       "variety": "Other",
@@ -127036,7 +128323,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Beetroot",
       "variety": "Beetroot",
@@ -128643,6 +129930,17 @@
     {
       "state": "Telangana",
       "district": "Hyderabad",
+      "market": "Alwal,RBZ",
+      "commodity": "Beetroot",
+      "variety": "Beetroot",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2300,
+      "maxPrice": 2300,
+      "modalPrice": 2300
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
       "market": "Bowenpally APMC",
       "commodity": "Beetroot",
       "variety": "Beetroot",
@@ -128906,7 +130204,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Capsicum",
       "variety": "Capsicum",
@@ -128917,7 +130215,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kaithal",
+      "district": "Siwan",
       "market": "Siwan APMC",
       "commodity": "Capsicum",
       "variety": "Capsicum",
@@ -129225,6 +130523,17 @@
     },
     {
       "state": "Kerala",
+      "district": "Alappuzha",
+      "market": "Aroor Market",
+      "commodity": "Capsicum",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 8000,
+      "maxPrice": 8200,
+      "modalPrice": 8100
+    },
+    {
+      "state": "Kerala",
       "district": "Kottayam",
       "market": "Athirampuzha Market",
       "commodity": "Capsicum",
@@ -129445,7 +130754,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Capsicum",
       "variety": "Capsicum",
@@ -129497,6 +130806,17 @@
       "minPrice": 5000,
       "maxPrice": 5000,
       "modalPrice": 5000
+    },
+    {
+      "state": "Punjab",
+      "district": "Hoshiarpur",
+      "market": "Mukerian(Talwara) APMC",
+      "commodity": "Capsicum",
+      "variety": "Capsicum",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 3000,
+      "maxPrice": 5000,
+      "modalPrice": 4000
     },
     {
       "state": "Punjab",
@@ -130941,7 +132261,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Cucumbar(Kheera)",
       "variety": "Cucumbar",
@@ -130974,7 +132294,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kaithal",
+      "district": "Siwan",
       "market": "Siwan APMC",
       "commodity": "Cucumbar(Kheera)",
       "variety": "Other",
@@ -131943,6 +133263,17 @@
     {
       "state": "Maharashtra",
       "district": "Pune",
+      "market": "Junnar(Otur)",
+      "commodity": "Cucumbar(Kheera)",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1000,
+      "maxPrice": 2900,
+      "modalPrice": 2200
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
       "market": "Pune(Khadiki)",
       "commodity": "Cucumbar(Kheera)",
       "variety": "Other",
@@ -132239,7 +133570,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Cucumbar(Kheera)",
       "variety": "Other",
@@ -133658,7 +134989,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Cucumbar(Kheera)",
       "variety": "Other",
@@ -133691,7 +135022,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Maihar",
+      "district": "Nanital",
       "market": "Ramnagar APMC",
       "commodity": "Cucumbar(Kheera)",
       "variety": "Other",
@@ -134293,6 +135624,17 @@
       "minPrice": 4000,
       "maxPrice": 5000,
       "modalPrice": 4500
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
+      "market": "Junnar(Otur)",
+      "commodity": "Drumstick",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2000,
+      "maxPrice": 5000,
+      "modalPrice": 3500
     },
     {
       "state": "Maharashtra",
@@ -136320,7 +137662,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Raddish",
       "variety": "Raddish",
@@ -136353,7 +137695,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kaithal",
+      "district": "Siwan",
       "market": "Siwan APMC",
       "commodity": "Raddish",
       "variety": "Other",
@@ -136880,6 +138222,17 @@
       "modalPrice": 1500
     },
     {
+      "state": "Maharashtra",
+      "district": "Pune",
+      "market": "Pune(Manjri)",
+      "commodity": "Raddish",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 700,
+      "maxPrice": 2000,
+      "modalPrice": 1000
+    },
+    {
       "state": "Delhi",
       "district": "Delhi",
       "market": "APMC Azadpur",
@@ -136969,6 +138322,17 @@
     },
     {
       "state": "Odisha",
+      "district": "Sambalpur",
+      "market": "Gosala APMC",
+      "commodity": "Raddish",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1410,
+      "maxPrice": 1430,
+      "modalPrice": 1420
+    },
+    {
+      "state": "Odisha",
       "district": "Cuttack",
       "market": "Kendupatna APMC",
       "commodity": "Raddish",
@@ -137010,6 +138374,28 @@
       "minPrice": 1500,
       "maxPrice": 1500,
       "modalPrice": 1500
+    },
+    {
+      "state": "Odisha",
+      "district": "Sambalpur",
+      "market": "Sahaspur APMC",
+      "commodity": "Raddish",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1400,
+      "maxPrice": 1440,
+      "modalPrice": 1420
+    },
+    {
+      "state": "Odisha",
+      "district": "Kanker",
+      "market": "Sambalpur APMC",
+      "commodity": "Raddish",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 1400,
+      "maxPrice": 1460,
+      "modalPrice": 1430
     },
     {
       "state": "Punjab",
@@ -137112,7 +138498,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Raddish",
       "variety": "Raddish",
@@ -137197,6 +138583,17 @@
       "minPrice": 400,
       "maxPrice": 600,
       "modalPrice": 500
+    },
+    {
+      "state": "Punjab",
+      "district": "Hoshiarpur",
+      "market": "Mukerian(Talwara) APMC",
+      "commodity": "Raddish",
+      "variety": "Raddish",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 800,
+      "maxPrice": 1200,
+      "modalPrice": 1000
     },
     {
       "state": "Punjab",
@@ -141568,6 +142965,17 @@
     {
       "state": "Telangana",
       "district": "Hyderabad",
+      "market": "Alwal,RBZ",
+      "commodity": "Ridgeguard(Tori)",
+      "variety": "Other",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4500,
+      "maxPrice": 4500,
+      "modalPrice": 4500
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
       "market": "Bowenpally APMC",
       "commodity": "Ridgeguard(Tori)",
       "variety": "Ridgeguard(Tori)",
@@ -141842,7 +143250,7 @@
     },
     {
       "state": "Rajasthan",
-      "district": "Kota",
+      "district": "Bilaspur",
       "market": "Kota APMC",
       "commodity": "Paddy(Basmati)",
       "variety": "Other",
@@ -143300,8 +144708,8 @@
       "variety": "Dollar Gram",
       "arrivalDate": "2026-12-15",
       "minPrice": 6000,
-      "maxPrice": 8500,
-      "modalPrice": 8500
+      "maxPrice": 8890,
+      "modalPrice": 8890
     },
     {
       "state": "Madhya Pradesh",
@@ -143322,7 +144730,7 @@
       "variety": "Dollar Gram",
       "arrivalDate": "2026-12-15",
       "minPrice": 5300,
-      "maxPrice": 9600,
+      "maxPrice": 10460,
       "modalPrice": 9500
     },
     {
@@ -143998,7 +145406,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rampur",
       "market": "Shahabad APMC",
       "commodity": "Lemon",
       "variety": "Other",
@@ -144284,7 +145692,7 @@
     },
     {
       "state": "Punjab",
-      "district": "Shahjahanpur",
+      "district": "Fazilka",
       "market": "Jalalabad APMC",
       "commodity": "Lemon",
       "variety": "Lemon",
@@ -146022,7 +147430,7 @@
     },
     {
       "state": "Uttarakhand",
-      "district": "Cachar",
+      "district": "Udhamsinghnagar",
       "market": "Kashipur APMC",
       "commodity": "Lemon",
       "variety": "Other",
@@ -146074,6 +147482,50 @@
       "minPrice": 12000,
       "maxPrice": 15000,
       "modalPrice": 14000
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Narmadapuram",
+      "market": "Babai (Makhan Nagar) APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "1885",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4851,
+      "maxPrice": 4851,
+      "modalPrice": 4851
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Narmadapuram",
+      "market": "Bankhedi APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Dhan",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 2051,
+      "maxPrice": 4916,
+      "modalPrice": 4850
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Gwalior",
+      "market": "Dabra APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "1718",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 4450,
+      "maxPrice": 5100,
+      "modalPrice": 4700
+    },
+    {
+      "state": "Telangana",
+      "district": "Warangal",
+      "market": "Warangal APMC",
+      "commodity": "Groundnut",
+      "variety": "F.A.Q",
+      "arrivalDate": "2026-12-15",
+      "minPrice": 6000,
+      "maxPrice": 8790,
+      "modalPrice": 7640
     },
     {
       "state": "Madhya Pradesh",
@@ -146151,17 +147603,6 @@
       "minPrice": 6601,
       "maxPrice": 13000,
       "modalPrice": 10900
-    },
-    {
-      "state": "Madhya Pradesh",
-      "district": "Rajgarh",
-      "market": "Narsinghgarh APMC",
-      "commodity": "Garlic",
-      "variety": "Garlic",
-      "arrivalDate": "2026-12-15",
-      "minPrice": 2300,
-      "maxPrice": 16000,
-      "modalPrice": 13000
     },
     {
       "state": "Madhya Pradesh",
@@ -1175897,17 +1177338,6 @@
     },
     {
       "state": "Madhya Pradesh",
-      "district": "Chhatarpur",
-      "market": "Chhatarpur APMC",
-      "commodity": "Bengal Gram(Gram)(Whole)",
-      "variety": "Gram",
-      "arrivalDate": "2026-12-02",
-      "minPrice": 6800,
-      "maxPrice": 7000,
-      "modalPrice": 7000
-    },
-    {
-      "state": "Madhya Pradesh",
       "district": "Dindori",
       "market": "Dindori APMC",
       "commodity": "Bengal Gram(Gram)(Whole)",
@@ -1178666,17 +1180096,6 @@
       "minPrice": 8000,
       "maxPrice": 8000,
       "modalPrice": 8000
-    },
-    {
-      "state": "Maharashtra",
-      "district": "Nagpur",
-      "market": "APMC Mandhal",
-      "commodity": "Chili Red",
-      "variety": "Other",
-      "arrivalDate": "2026-12-01",
-      "minPrice": 14000,
-      "maxPrice": 21000,
-      "modalPrice": 18000
     },
     {
       "state": "Rajasthan",
