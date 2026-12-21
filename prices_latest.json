@@ -1,11 +1,22 @@
 {
   "version": 1,
   "date": "2026-12-21",
-  "updatedAtMs": 1797813326812,
-  "recordsCount": 103280,
+  "updatedAtMs": 1797815142717,
+  "recordsCount": 103283,
   "statesCount": 29,
   "commoditiesCount": 280,
   "records": [
+    {
+      "state": "Andhra Pradesh",
+      "district": "Nandyal",
+      "market": "Koilkunta APMC",
+      "commodity": "Jowar(Sorghum)",
+      "variety": "Jowar ( White)",
+      "arrivalDate": "2026-12-21",
+      "minPrice": 3500,
+      "maxPrice": 3900,
+      "modalPrice": 3700
+    },
     {
       "state": "Andhra Pradesh",
       "district": "Palnadu",
@@ -27,6 +38,17 @@
       "minPrice": 2441,
       "maxPrice": 2441,
       "modalPrice": 2441
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Kakinada",
+      "market": "Peddapuram APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy",
+      "arrivalDate": "2026-12-21",
+      "minPrice": 2441,
+      "maxPrice": 2460,
+      "modalPrice": 2450
     },
     {
       "state": "Telangana",
@@ -117,6 +139,28 @@
       "modalPrice": 2400
     },
     {
+      "state": "Bihar",
+      "district": "Rohtas",
+      "market": "Vikramganj APMC",
+      "commodity": "Onion",
+      "variety": "1st Sort",
+      "arrivalDate": "2026-12-21",
+      "minPrice": 3500,
+      "maxPrice": 3500,
+      "modalPrice": 3500
+    },
+    {
+      "state": "Bihar",
+      "district": "Rohtas",
+      "market": "Vikramganj APMC",
+      "commodity": "Potato",
+      "variety": "Badshah",
+      "arrivalDate": "2026-12-21",
+      "minPrice": 1400,
+      "maxPrice": 1400,
+      "modalPrice": 1400
+    },
+    {
       "state": "Haryana",
       "district": "Kurukshetra",
       "market": "Babain APMC",
@@ -126,6 +170,39 @@
       "minPrice": 705,
       "maxPrice": 705,
       "modalPrice": 705
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Alluri Sitharama Raju",
+      "market": "Chintapally APMC",
+      "commodity": "Turmeric",
+      "variety": "Finger",
+      "arrivalDate": "2026-12-21",
+      "minPrice": 14200,
+      "maxPrice": 14435,
+      "modalPrice": 14300
+    },
+    {
+      "state": "Bihar",
+      "district": "Rohtas",
+      "market": "Vikramganj APMC",
+      "commodity": "Brinjal",
+      "variety": "Arkasheela Mattigulla",
+      "arrivalDate": "2026-12-21",
+      "minPrice": 3000,
+      "maxPrice": 3000,
+      "modalPrice": 3000
+    },
+    {
+      "state": "Bihar",
+      "district": "Rohtas",
+      "market": "Vikramganj APMC",
+      "commodity": "Tomato",
+      "variety": "Deshi",
+      "arrivalDate": "2026-12-21",
+      "minPrice": 2500,
+      "maxPrice": 2500,
+      "modalPrice": 2500
     },
     {
       "state": "Andhra Pradesh",
@@ -1130125,17 +1130202,6 @@
       "modalPrice": 8625
     },
     {
-      "state": "Bihar",
-      "district": "Rohtas",
-      "market": "Vikramganj APMC",
-      "commodity": "Onion",
-      "variety": "1st Sort",
-      "arrivalDate": "2026-11-25",
-      "minPrice": 4800,
-      "maxPrice": 4800,
-      "modalPrice": 4800
-    },
-    {
       "state": "Maharashtra",
       "district": "Nashik",
       "market": "Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krushi Utpann Bajar Samati-Abhona-Kalwan",
@@ -1130158,17 +1130224,6 @@
       "modalPrice": 5000
     },
     {
-      "state": "Bihar",
-      "district": "Rohtas",
-      "market": "Vikramganj APMC",
-      "commodity": "Potato",
-      "variety": "Badshah",
-      "arrivalDate": "2026-11-25",
-      "minPrice": 1100,
-      "maxPrice": 1100,
-      "modalPrice": 1100
-    },
-    {
       "state": "Kerala",
       "district": "Malappuram",
       "market": "Manjeri Market",
@@ -1130189,17 +1130244,6 @@
       "minPrice": 20000,
       "maxPrice": 25000,
       "modalPrice": 23500
-    },
-    {
-      "state": "Bihar",
-      "district": "Rohtas",
-      "market": "Vikramganj APMC",
-      "commodity": "Brinjal",
-      "variety": "Arkasheela Mattigulla",
-      "arrivalDate": "2026-11-25",
-      "minPrice": 2800,
-      "maxPrice": 2800,
-      "modalPrice": 2800
     },
     {
       "state": "Gujarat",
@@ -1130541,17 +1130585,6 @@
       "minPrice": 3500,
       "maxPrice": 3800,
       "modalPrice": 3600
-    },
-    {
-      "state": "Bihar",
-      "district": "Rohtas",
-      "market": "Vikramganj APMC",
-      "commodity": "Tomato",
-      "variety": "Deshi",
-      "arrivalDate": "2026-11-25",
-      "minPrice": 3500,
-      "maxPrice": 3500,
-      "modalPrice": 3500
     },
     {
       "state": "Kerala",
